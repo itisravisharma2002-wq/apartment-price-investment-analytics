@@ -1,0 +1,19 @@
+{
+  "raw_listings": 1278,
+  "invalid_area_or_price_removed": 10,
+  "duplicate_listings_removed": 28,
+  "missing_rents_estimated": 33,
+  "clean_listings": 1240,
+  "test_r2_log_price": 0.841,
+  "test_mae_inr": 1754874,
+  "test_mape_pct": 16.1,
+  "median_price_inr": 10280000,
+  "median_price_per_sqft": 8887,
+  "median_gross_yield_pct": 3.47,
+  "median_net_yield_pct": 2.63,
+  "unusually_low": 21,
+  "unusually_high": 18,
+  "strong_candidates": 92,
+  "best_locality_by_median_score": "Gachibowli, Hyderabad",
+  "best_locality_median_score": 53.7
+}

@@ -1,0 +1,18 @@
+Price per Sq Ft
+[price_inr] / [area_sqft]
+
+Gross Rental Yield %
+[monthly_rent_inr] * 12 / [price_inr] * 100
+
+Net Rental Yield %
+(([monthly_rent_inr] * 0.95) - [maintenance_monthly_inr]) * 12
+/ [price_inr] * 100
+
+Price to Annual Rent
+[price_inr] / ([monthly_rent_inr] * 12)
+
+Value vs Locality %
+([locality_value_ratio] - 1) * 100
+
+Strong Candidate?
+[investment_band] = "Strong candidate"

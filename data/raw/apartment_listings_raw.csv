@@ -1,0 +1,1279 @@
+listing_id,city,locality,bhk,area_sqft,price_inr,monthly_rent_inr,property_age_years,furnishing,floor,total_floors,parking,metro_distance_km,maintenance_monthly_inr,listed_date,seller_type
+A0956,Kolkata,New Town,1,753,6920000,21000.0,15,Unfurnished,2,29,Yes,1.7,5766,2025-07-31,Builder
+A1205,,Powai,2,1050,23800000,,23,Semi-furnished,3,27,No,6.28,8826,2025-07-17,Builder
+A0052,Kolkata,Salt Lake,3,1395,5576267,24500.0,18,Semi-furnished,15,12,Yes,1.78,2206,2025-09-18,Agent
+A0783,Ahmedabad,SG Highway,2,1089,7980000,27000.0,13,Semi-furnished,15,10,Yes,3.09,6678,2025-08-03,Agent
+A0035,Ahmedabad,Maninagar,2,844,4550000,14500.0,16,Semi-furnished,1,14,Yes,1.43,3510,2025-07-27,Owner
+A0973,Pune,Baner,2,978,8740000,23000.0,10,Furnished,4,33,Yes,5.11,6109,2025-08-04,Builder
+A0733,Mumbai,Thane West,3,1438,24780000,56500.0,25,Semi-furnished,17,22,Yes,2.38,8352,2025-08-24,Agent
+A0479,Kolkata,New Town,3,1430,11400000,36500.0,12,Unfurnished,24,21,Yes,0.5,8245,2025-07-20,Builder
+A1021,Delhi NCR,Noida Sector 62,2,788,8590000,18500.0,24,Furnished,1,23,No,3.68,8943,2025-07-30,Agent
+A0547,Mumbai,Powai,2,1134,29070000,90500.0,15,Furnished,30,21,Yes,7.3,3468,2025-09-08,Builder
+A0778,Mumbai,Malad West,4,1862,38890000,100000.0,5,Semi-furnished,4,7,Yes,0.46,2583,2025-08-21,Builder
+A0769,Pune,Hinjewadi,2,1130,12010000,34000.0,24,Furnished,7,22,No,1.1,8482,2025-08-13,Agent
+A0641,Mumbai,Andheri West,3,1551,31650000,82500.0,23,Furnished,29,4,Yes,1.97,8393,2025-09-01,Agent
+A0448,Ahmedabad,Chandkheda,1,822,4060000,14000.0,0,Furnished,9,8,Yes,1.99,4685,2025-08-04,Agent
+A1168,Chennai,Porur,4,1831,16380000,48500.0,3,Semi-furnished,23,32,No,2.07,3354,2025-08-23,Agent
+A0064,Chennai,Velachery,4,2001,13730000,45500.0,17,Unfurnished,15,12,Yes,0.48,4123,2025-09-25,Builder
+A0718,Ahmedabad,Bopal,3,1291,7380000,20000.0,19,Furnished,18,15,No,4.29,8150,2025-09-22,Agent
+A1195,Chennai,Anna Nagar,1,791,8620000,23000.0,6,Furnished,23,10,Yes,3.74,5409,2025-09-17,Builder
+A1076,Delhi NCR,Noida Sector 62,3,1798,19820000,64000.0,12,Semi-furnished,14,26,No,3.57,3218,2025-09-07,Owner
+A0356,Bengaluru,Electronic City,2,960,8510000,25500.0,25,Furnished,1,35,Yes,0.66,5219,2025-08-22,Agent
+A0217,Chennai,Anna Nagar,2,1081,9280000,23500.0,20,Semi-furnished,12,9,Yes,0.95,5122,2025-07-24,Builder
+A0326,Bengaluru,Electronic City,2,940,7740000,23000.0,18,Unfurnished,9,28,Yes,2.95,3691,2025-09-26,Owner
+A1017,Ahmedabad,Maninagar,2,745,4320000,13500.0,11,Unfurnished,13,29,Yes,3.62,6578,2025-07-14,Owner
+A0825,Hyderabad,Kukatpally,2,1126,7200000,23000.0,22,Furnished,26,6,Yes,5.24,3328,2025-08-03,Owner
+A1211,Mumbai,Powai,2,1026,23850000,54500.0,24,Furnished,5,24,Yes,1.6,8614,2025-08-02,Agent
+A0238,Kolkata,Salt Lake,2,890,6950000,21000.0,24,Unfurnished,27,16,Yes,5.16,9357,2025-09-26,Agent
+A0114,Chennai,OMR,4,1828,18850000,65000.0,10,Semi-furnished,17,15,Yes,2.24,7567,2025-07-18,Owner
+A0455,Delhi NCR,Rohini,2,1043,13320000,34500.0,7,Semi-furnished,28,30,No,3.26,3246,2025-09-11,Owner
+A0504,Ahmedabad,Bopal,4,2059,13370000,44000.0,11,Semi-furnished,19,11,Yes,2.5,9166,2025-09-02,Agent
+A0505,,Hinjewadi,2,866,8430000,21500.0,7,Unfurnished,25,28,Yes,0.44,5537,2025-08-18,Agent
+A0337,Pune,Baner,2,739,6620000,21500.0,19,Unfurnished,14,4,Yes,1.39,3980,2025-08-26,Agent
+A0598,Kolkata,Salt Lake,1,599,4380000,13000.0,25,Semi-furnished,25,11,Yes,4.83,3643,2025-08-25,Agent
+A0873,Hyderabad,Uppal,3,1543,9890000,26000.0,9,Furnished,17,19,No,2.23,2993,2025-08-14,Agent
+A0242,Delhi NCR,Dwarka,4,2010,26780000,69500.0,17,Semi-furnished,16,23,No,1.01,7240,2025-08-25,Owner
+A0351,Chennai,OMR,1,642,7580000,22000.0,25,Furnished,2,11,Yes,1.99,2695,2025-08-10,Owner
+A0633,PUNE,Hinjewadi,1,525,11653005,14500.0,3,Unfurnished,15,16,Yes,9.4,7555,2025-07-07,Agent
+A1161,Bengaluru,Electronic City,3,1271,10450000,,19,Semi-furnished,30,13,Yes,0.64,2347,2025-08-15,Agent
+A0147,Mumbai,Andheri West,3,1565,36580000,114500.0,5,Unfurnished,24,5,Yes,1.55,5894,2025-08-25,Owner
+A0205,Hyderabad,Kondapur,3,1684,13850000,40500.0,4,Semi-furnished,23,35,Yes,1.25,6862,2025-07-02,Agent
+A0844,Delhi NCR,Rohini,3,1616,21140000,63500.0,18,Furnished,0,12,No,2.08,8841,2025-07-30,Agent
+A0475,Ahmedabad,Chandkheda,2,966,4510000,14500.0,24,Furnished,18,4,Yes,2.93,7247,2025-09-06,Owner
+A0672,Pune,Wakad,2,1071,7520000,20000.0,18,Semi-furnished,21,4,No,0.81,4551,2025-07-16,Builder
+A0190,Delhi NCR,Dwarka,2,1051,14000000,39000.0,25,Semi-furnished,27,28,Yes,1.82,9494,2025-09-16,Owner
+A0928,Ahmedabad,Maninagar,3,1423,8280000,32000.0,18,Furnished,13,17,No,0.93,5887,2025-07-23,Builder
+A0772,Mumbai,Andheri West,1,687,14090000,34000.0,23,Unfurnished,20,18,No,1.79,2577,2025-09-18,Agent
+A0180,Delhi NCR,Noida Sector 62,2,1070,12880000,38000.0,9,Unfurnished,29,35,Yes,0.22,1835,2025-08-31,Agent
+A1006,Bengaluru,Electronic City,2,1135,7460000,19500.0,10,Semi-furnished,23,5,Yes,3.73,6280,2025-09-26,Owner
+A0286,Hyderabad,Kondapur,3,1293,13060000,37000.0,16,Semi-furnished,1,30,Yes,0.41,6393,2025-07-25,Builder
+A0697,Mumbai,Andheri West,2,796,22760000,65000.0,23,Furnished,15,35,No,1.59,8921,2025-08-01,Builder
+A0839,Delhi NCR,Gurugram Sector 56,4,2093,17180000,39000.0,12,Furnished,17,24,No,0.68,4926,2025-09-12,Owner
+A0670,Pune,Wakad,1,581,3390000,10000.0,25,Semi-furnished,30,22,Yes,0.92,2974,2025-08-09,Owner
+A0452,Delhi NCR,Rohini,4,1991,21820000,56500.0,22,Semi-furnished,6,8,No,0.66,6147,2025-07-17,Agent
+A0972,Hyderabad,Kukatpally,4,2232,11868657,77000.0,0,Furnished,29,35,Yes,6.59,5425,2025-08-26,Agent
+A1232,Kolkata,Rajarhat,3,1310,10660000,37500.0,4,Semi-furnished,14,13,Yes,1.45,3654,2025-07-31,Agent
+A0607,Pune,Kharadi,3,1367,9990000,31000.0,18,Semi-furnished,30,20,Yes,0.71,8551,2025-09-16,Owner
+A0913,Bengaluru,Whitefield,3,1238,13990000,37000.0,4,Semi-furnished,17,23,Yes,2.37,5831,2025-07-06,Builder
+A0290,Pune,Baner,2,945,8560000,32500.0,23,Semi-furnished,11,14,Yes,0.9,9310,2025-08-27,Agent
+A1139,Mumbai,Thane West,1,494,11090000,28500.0,6,Semi-furnished,11,21,No,4.48,3195,2025-07-13,Agent
+A1117,Ahmedabad,Maninagar,2,999,5330000,19000.0,20,Semi-furnished,29,27,No,1.0,9291,2025-08-26,Agent
+A0416,Ahmedabad,Maninagar,2,1057,5610000,15500.0,1,Unfurnished,19,19,No,3.42,9141,2025-08-25,Agent
+A0099,Ahmedabad,SG Highway,2,953,6980000,26000.0,4,Semi-furnished,15,9,Yes,0.48,8710,2025-09-29,Owner
+A0790,Delhi NCR,Dwarka,3,1401,17990000,49000.0,9,Semi-furnished,30,35,Yes,3.19,8568,2025-08-11,Owner
+D0020,Mumbai,Andheri West,4,2238,54640000,144500.0,2,Unfurnished,29,11,Yes,1.15,5948,2025-08-22,Agent
+A0171,Ahmedabad,Chandkheda,3,1239,6160000,21000.0,9,Unfurnished,10,20,Yes,4.03,8202,2025-08-14,Owner
+A0703,Delhi NCR,Rohini,2,898,10100000,28000.0,22,Semi-furnished,10,19,Yes,0.96,3609,2025-07-26,Agent
+A0838,Pune,Baner,1,715,6390000,24000.0,18,Unfurnished,19,27,Yes,0.59,6113,2025-09-17,Owner
+A0173,Mumbai,Andheri West,1,552,15770000,35500.0,5,Semi-furnished,19,11,No,1.7,9037,2025-07-30,Builder
+A0187,Delhi NCR,Noida Sector 62,4,2001,20210000,37500.0,13,Furnished,1,32,Yes,2.41,7653,2025-09-05,Builder
+A1081,Ahmedabad,SG Highway,1,683,5560000,15500.0,11,Semi-furnished,14,15,Yes,1.07,4030,2025-07-30,Builder
+A0668,Delhi NCR,Noida Sector 62,2,1093,14230000,37500.0,2,Semi-furnished,28,8,Yes,2.79,4119,2025-08-10,Owner
+A0069,Ahmedabad,Maninagar,3,1523,8460000,24500.0,15,Semi-furnished,10,30,Yes,1.96,4366,2025-08-16,Builder
+A0618,Hyderabad,Kukatpally,1,399,3590000,11000.0,10,Unfurnished,11,5,Yes,5.59,2928,2025-08-16,Agent
+A0958,Delhi NCR,Noida Sector 62,2,928,11010000,33500.0,15,Furnished,15,10,Yes,6.37,7848,2025-09-16,Agent
+A0427,Bengaluru,Hebbal,3,1444,12950000,36000.0,25,Unfurnished,12,34,Yes,1.41,2871,2025-08-21,Agent
+A1191,Kolkata,Salt Lake,1,602,4240000,14500.0,4,Unfurnished,4,23,No,3.26,7093,2025-09-19,Owner
+A1057,Hyderabad,Kukatpally,2,876,6630000,20500.0,18,Semi-furnished,7,20,No,1.9,2880,2025-08-22,Agent
+A0263,Bengaluru,Whitefield,3,1479,21270000,57500.0,7,Furnished,6,17,Yes,0.51,4189,2025-08-16,Owner
+A0129,Hyderabad,Kondapur,3,1422,13780000,39000.0,11,Semi-furnished,26,15,Yes,3.4,3759,2025-08-24,Agent
+A0542,Pune,Wakad,3,1585,13490000,41500.0,18,Furnished,21,22,No,1.44,3939,2025-07-11,Owner
+A0152,Ahmedabad,SG Highway,2,1101,10490000,32000.0,15,Unfurnished,27,6,No,0.85,4161,2025-08-12,Agent
+A0801,Chennai,Anna Nagar,3,1285,9480000,24500.0,18,Unfurnished,7,18,No,4.39,4649,2025-07-31,Agent
+A1088,Hyderabad,Gachibowli,2,645,6850000,20000.0,18,Semi-furnished,4,24,Yes,2.33,5106,2025-08-05,Owner
+A0831,Bengaluru,Hebbal,3,1487,10220000,29500.0,16,Semi-furnished,7,9,No,5.39,4785,2025-09-18,Owner
+A0514,Mumbai,Thane West,4,2251,41410000,97000.0,17,Semi-furnished,6,17,No,1.48,1877,2025-07-26,Owner
+A1009,Ahmedabad,SG Highway,3,1241,11080000,40000.0,17,Furnished,19,15,Yes,3.63,4750,2025-09-12,Agent
+A0469,Mumbai,Powai,1,617,12260000,26500.0,15,Unfurnished,21,35,Yes,2.33,5119,2025-09-24,Agent
+A0111,Bengaluru,Whitefield,3,1459,16340000,49500.0,5,Semi-furnished,14,8,Yes,0.86,5363,2025-07-16,Agent
+A0892,Ahmedabad,Chandkheda,3,1156,5510000,19000.0,17,Furnished,9,9,Yes,2.3,1923,2025-08-26,Agent
+A0634,Ahmedabad,Bopal,3,1445,14270000,47500.0,0,Semi-furnished,29,30,Yes,4.18,2356,2025-07-31,Agent
+A1243,Chennai,OMR,3,1743,20250000,57000.0,5,Semi-furnished,23,10,Yes,1.08,4389,2025-09-29,Agent
+A0028,Kolkata,Rajarhat,4,2083,13230000,36500.0,1,Semi-furnished,30,20,Yes,3.11,3093,2025-07-17,Builder
+A0622,Hyderabad,Kukatpally,3,1430,12010000,38000.0,3,Furnished,23,20,Yes,2.24,7434,2025-09-27,Agent
+A0558,Kolkata,Rajarhat,1,511,3530000,12000.0,20,Semi-furnished,7,20,Yes,1.69,2713,2025-09-12,Owner
+A0254,Hyderabad,Gachibowli,3,1388,13820000,42000.0,16,Unfurnished,17,30,No,0.55,4890,2025-08-10,Agent
+D0023,Bengaluru,HSR Layout,1,687,6420000,16000.0,6,Furnished,3,11,Yes,0.92,5832,2025-08-31,Agent
+D0015,Ahmedabad,Chandkheda,1,822,4060000,14000.0,0,Furnished,9,8,Yes,1.99,4685,2025-08-04,Agent
+A0930,Kolkata,Rajarhat,3,1365,9150000,25000.0,20,Furnished,14,8,Yes,2.13,4850,2025-08-10,Agent
+A0994,,Behala,3,1346,10340000,29000.0,8,Furnished,24,16,No,2.71,3743,2025-09-25,Agent
+A0751,Bengaluru,Whitefield,3,1320,14850000,42500.0,24,Semi-furnished,28,21,Yes,2.6,6460,2025-09-29,Agent
+A1016,Delhi NCR,Noida Sector 62,2,1116,8830000,24500.0,21,Semi-furnished,21,32,No,2.72,4960,2025-09-05,Agent
+A0678,Chennai,Porur,2,1207,11420000,31500.0,14,Furnished,1,14,Yes,1.27,8664,2025-07-29,Builder
+A0421,Pune,Kharadi,3,1570,11430000,31500.0,4,Unfurnished,29,13,No,3.62,7766,2025-08-11,Owner
+A0047,Mumbai,Powai,2,960,20530000,58500.0,22,Semi-furnished,25,16,No,2.75,6190,2025-09-21,Owner
+A0307,Hyderabad,Kukatpally,3,1202,12270000,42000.0,1,Furnished,18,16,Yes,1.14,5954,2025-08-30,Owner
+A0229,Chennai,Velachery,1,406,2530000,6500.0,16,Semi-furnished,21,22,Yes,1.1,5311,2025-07-18,Agent
+A0102,Pune,Kharadi,2,1005,9170000,26500.0,7,Unfurnished,27,23,No,4.66,8556,2025-08-03,Agent
+A0142,Delhi NCR,Gurugram Sector 56,2,1124,10870000,,6,Furnished,10,35,Yes,3.71,7639,2025-08-12,Builder
+A0110,Delhi NCR,Gurugram Sector 56,3,1473,13790000,36000.0,19,Unfurnished,25,4,Yes,7.29,5011,2025-08-10,Agent
+A0531,Ahmedabad,Chandkheda,2,958,5410000,19500.0,8,Unfurnished,25,20,Yes,0.99,3809,2025-08-09,Owner
+A0686,Bengaluru,Hebbal,1,446,4400000,12500.0,10,Semi-furnished,25,14,Yes,2.31,6130,2025-07-02,Agent
+A0419,Pune,Wakad,2,1140,10200000,28000.0,9,Unfurnished,20,9,Yes,4.17,5815,2025-07-17,Owner
+A0700,Chennai,Porur,3,1410,5714539,29000.0,6,Furnished,22,5,No,0.7,6260,2025-09-13,Agent
+A0501,Mumbai,Malad West,2,610,11380000,25500.0,6,Unfurnished,27,8,Yes,0.41,8671,2025-07-24,Owner
+A0780,Pune,Wakad,4,2028,21230000,71500.0,15,Semi-furnished,26,19,Yes,1.95,8064,2025-08-14,Owner
+A0882,Mumbai,Powai,2,923,23080000,59500.0,7,Semi-furnished,26,7,Yes,0.62,2731,2025-09-26,Agent
+A0840,Bengaluru,HSR Layout,3,1227,12990000,37500.0,17,Furnished,26,18,Yes,0.79,4719,2025-08-05,Builder
+A0463,Mumbai,Thane West,1,571,11770000,32500.0,19,Furnished,23,5,Yes,3.33,4234,2025-07-19,Builder
+A0869,Bengaluru,Hebbal,4,2168,22580000,70000.0,4,Furnished,30,24,Yes,1.53,7363,2025-09-09,Agent
+A0903,Chennai,OMR,1,639,5540000,13500.0,13,Semi-furnished,12,35,Yes,1.1,3891,2025-09-19,Builder
+A0208,Ahmedabad,Maninagar,2,946,6930000,23000.0,6,Furnished,25,23,No,5.91,3693,2025-08-14,Agent
+A0413,Ahmedabad,Chandkheda,3,1501,9290000,,8,Furnished,11,22,No,1.0,1989,2025-08-11,Agent
+A1225,Chennai,OMR,3,1540,17050000,47500.0,15,Semi-furnished,17,4,No,2.37,3970,2025-07-11,Agent
+A0565,Mumbai,Thane West,3,1304,13195775,64000.0,7,Semi-furnished,24,23,Yes,1.95,2678,2025-07-25,Agent
+A0570,Kolkata,Rajarhat,2,1027,6880000,27000.0,14,Semi-furnished,4,11,Yes,1.38,3173,2025-08-03,Owner
+A0667,Hyderabad,Kondapur,2,1090,10620000,37500.0,19,Furnished,22,7,Yes,3.01,9219,2025-08-03,Agent
+A0532,Chennai,OMR,2,965,10590000,27500.0,20,Furnished,5,24,Yes,2.95,7632,2025-07-12,Agent
+A1063,Hyderabad,Kondapur,3,1498,12910000,46000.0,16,Semi-furnished,24,30,Yes,1.85,9027,2025-08-22,Agent
+A0904,Bengaluru,Hebbal,2,1058,9440000,26500.0,3,Semi-furnished,2,10,Yes,0.66,6026,2025-09-01,Agent
+A0977,Chennai,Anna Nagar,2,961,9510000,29000.0,13,Furnished,18,13,Yes,4.17,4618,2025-08-16,Owner
+A0901,Ahmedabad,Maninagar,2,704,5110000,13500.0,10,Furnished,29,25,No,0.85,2875,2025-09-06,Builder
+A1237,Mumbai,Powai,2,869,20260000,51500.0,13,Unfurnished,10,29,Yes,2.1,5225,2025-09-02,Agent
+A1240,Hyderabad,Kukatpally,2,1005,6520000,19500.0,21,Furnished,18,27,Yes,2.42,2945,2025-08-16,Agent
+A0221,Pune,Kharadi,3,1497,10480000,26500.0,0,Furnished,26,15,Yes,5.94,8076,2025-07-22,Agent
+A0061,Hyderabad,Kukatpally,2,892,7240000,21500.0,6,Semi-furnished,10,10,No,1.99,8630,2025-08-05,Agent
+A0285,Delhi NCR,Noida Sector 62,3,1379,12580000,33500.0,3,Unfurnished,26,6,Yes,2.17,3103,2025-09-05,Builder
+A0688,Delhi NCR,Noida Sector 62,1,577,5180000,11000.0,17,Furnished,22,4,No,1.92,4031,2025-09-04,Agent
+A0490,Bengaluru,Hebbal,3,1539,13090000,41500.0,14,Unfurnished,10,35,Yes,1.6,6295,2025-09-05,Agent
+A1086,Hyderabad,Kondapur,3,1282,10860000,34000.0,13,Semi-furnished,4,33,Yes,1.35,9223,2025-09-16,Agent
+A0985,Bengaluru,HSR Layout,1,540,5710000,15000.0,23,Unfurnished,24,15,Yes,1.87,5388,2025-07-06,Owner
+A1141,Pune,Kharadi,2,1014,8980000,22500.0,21,Furnished,17,6,No,0.77,3762,2025-07-05,Agent
+A1114,Pune,Kharadi,4,2023,20950000,60500.0,8,Furnished,13,18,Yes,2.51,3174,2025-08-15,Agent
+A1011,Kolkata,Salt Lake,3,1492,14380000,47500.0,2,Furnished,23,14,Yes,1.04,3936,2025-09-29,Agent
+A0612,Mumbai,Thane West,2,1019,22610000,63000.0,4,Semi-furnished,12,10,No,1.03,9447,2025-07-04,Agent
+A0969,Kolkata,Behala,2,1177,6460000,23500.0,11,Furnished,14,5,Yes,7.27,2771,2025-08-05,Agent
+A0489,Hyderabad,Kondapur,1,662,6110000,21000.0,15,Furnished,20,30,Yes,2.99,2525,2025-09-28,Agent
+A0279,Mumbai,Powai,4,1928,46540000,115000.0,9,Unfurnished,26,20,Yes,1.55,3040,2025-08-16,Agent
+A0408,Chennai,Anna Nagar,1,841,8440000,25000.0,19,Semi-furnished,4,25,Yes,3.44,7449,2025-07-04,Owner
+D0027,Bengaluru,Whitefield,3,1459,16340000,49500.0,5,Semi-furnished,14,8,Yes,0.86,5363,2025-07-16,Agent
+D0010,Delhi NCR,Noida Sector 62,2,1070,12880000,38000.0,9,Unfurnished,29,35,Yes,0.22,1835,2025-08-31,Agent
+A0010,Ahmedabad,Bopal,1,624,4850000,16000.0,24,Semi-furnished,26,24,No,0.8,9132,2025-08-17,Agent
+A1159,Pune,Wakad,3,1376,10790000,34000.0,24,Unfurnished,21,16,No,4.89,4969,2025-09-06,Owner
+A0054,Pune,Wakad,1,739,4672012,30000.0,13,Semi-furnished,0,4,Yes,1.22,3600,2025-08-03,Agent
+A0306,Bengaluru,Hebbal,3,1412,11970000,36000.0,9,Furnished,26,21,Yes,4.06,6083,2025-09-14,Agent
+A0879,Hyderabad,Uppal,2,1028,6030000,19000.0,23,Unfurnished,4,18,No,2.59,8206,2025-09-27,Owner
+A0894,Ahmedabad,SG Highway,4,1825,13250000,47500.0,6,Unfurnished,5,9,No,0.95,9483,2025-07-07,Agent
+A0986,Kolkata,Rajarhat,2,991,5110000,15000.0,11,Furnished,6,7,Yes,1.91,5607,2025-07-06,Agent
+A0041,Kolkata,Rajarhat,2,1115,8630000,29500.0,13,Semi-furnished,21,11,Yes,1.66,2280,2025-08-23,Agent
+A0572,Ahmedabad,Bopal,4,2177,13030000,47500.0,17,Semi-furnished,30,35,No,3.59,9413,2025-09-09,Agent
+A0706,Kolkata,Behala,3,1496,10230000,34000.0,6,Semi-furnished,13,9,No,1.47,2080,2025-08-08,Builder
+A0643,Hyderabad,Kukatpally,1,700,12544962,20000.0,0,Semi-furnished,26,16,Yes,4.94,7905,2025-07-06,Agent
+A0709,Chennai,Porur,3,1449,17060000,41000.0,7,Furnished,3,23,No,2.35,3058,2025-08-15,Owner
+A0753,Pune,Kharadi,1,660,5340000,15000.0,6,Semi-furnished,22,35,Yes,6.15,8854,2025-08-09,Agent
+A0084,Chennai,OMR,3,1493,13350000,40000.0,14,Semi-furnished,6,28,No,6.4,8178,2025-07-24,Builder
+A1235,Kolkata,Salt Lake,2,907,7320000,20500.0,11,Semi-furnished,24,17,Yes,1.97,7007,2025-08-30,Owner
+A1053,Ahmedabad,SG Highway,3,1610,12660000,36000.0,14,Furnished,16,27,Yes,3.0,9432,2025-08-28,Agent
+A0830,Delhi NCR,Gurugram Sector 56,2,1202,9750000,27500.0,10,Furnished,5,8,No,1.13,9434,2025-08-07,Owner
+A0738,Chennai,Porur,2,857,5960000,18500.0,20,Semi-furnished,30,12,Yes,1.47,5147,2025-09-21,Agent
+A0745,Delhi NCR,Rohini,3,1573,23140000,58000.0,16,Semi-furnished,28,9,No,5.06,7315,2025-07-19,Agent
+A0800,Chennai,OMR,2,1010,9280000,34000.0,23,Semi-furnished,27,4,Yes,3.69,4801,2025-08-12,Owner
+A1025,Pune,Hinjewadi,1,601,6830000,22500.0,18,Semi-furnished,7,19,Yes,1.31,9147,2025-08-20,Owner
+A0757,Hyderabad,Kondapur,2,823,7320000,,11,Furnished,30,8,Yes,1.21,5671,2025-08-12,Owner
+A0380,Kolkata,New Town,3,-500,19420000,64000.0,8,Furnished,15,32,No,0.95,5027,2025-07-31,Agent
+A0284,Bengaluru,Whitefield,3,1374,11650000,34000.0,25,Furnished,12,29,Yes,0.15,4870,2025-07-29,Owner
+A0097,Chennai,Velachery,3,1572,11070000,27500.0,25,Semi-furnished,3,4,No,5.23,5817,2025-09-11,Builder
+A1106,Delhi NCR,Dwarka,2,973,13890000,39500.0,3,Semi-furnished,11,22,Yes,2.21,3592,2025-09-20,Builder
+A0309,Bengaluru,Electronic City,2,1204,9860000,27500.0,14,Semi-furnished,18,31,Yes,1.58,9401,2025-09-19,Builder
+A0511,Bengaluru,Hebbal,4,2127,21780000,57500.0,20,Unfurnished,11,7,Yes,0.89,7179,2025-07-21,Owner
+A0126,Ahmedabad,SG Highway,3,1405,9920000,38000.0,18,Unfurnished,12,14,Yes,0.06,6348,2025-09-05,Owner
+A0965,Mumbai,Malad West,3,1530,28000000,64500.0,20,Furnished,24,22,Yes,2.33,9394,2025-07-07,Owner
+A0055,Delhi NCR,Dwarka,2,1038,14630000,41500.0,11,Semi-furnished,14,6,No,3.35,6172,2025-08-22,Agent
+A0327,Hyderabad,Kukatpally,2,980,7900000,23000.0,2,Unfurnished,24,22,Yes,3.28,5193,2025-08-08,Agent
+A0124,Chennai,Velachery,3,1516,10520000,25000.0,22,Semi-furnished,30,29,No,1.55,8004,2025-08-15,Agent
+A0100,Chennai,Velachery,2,936,6640000,21000.0,24,Unfurnished,26,6,Yes,2.58,7610,2025-09-28,Owner
+D0028,Pune,Wakad,3,1432,11600000,32000.0,1,Unfurnished,4,17,Yes,5.73,8340,2025-09-13,Agent
+A1187,Ahmedabad,Maninagar,4,1855,10850000,38500.0,8,Semi-furnished,0,20,Yes,0.74,6463,2025-09-12,Agent
+A0591,Ahmedabad,Bopal,3,1587,13000000,40000.0,13,Furnished,0,28,No,0.46,7071,2025-09-30,Builder
+A0474,Chennai,Porur,2,727,4880000,11500.0,20,Unfurnished,4,12,Yes,3.57,8407,2025-09-16,Agent
+A0098,Pune,Kharadi,2,864,5940000,17500.0,23,Furnished,0,23,Yes,2.05,7196,2025-09-06,Owner
+A0821,Bengaluru,Whitefield,3,1297,11970000,28500.0,14,Semi-furnished,29,11,Yes,3.28,3535,2025-07-22,Owner
+A0579,Mumbai,Malad West,3,1344,23300000,56500.0,10,Furnished,27,11,Yes,1.78,2461,2025-07-18,Owner
+A0619,Bengaluru,Electronic City,1,874,6690000,19500.0,22,Furnished,9,20,No,0.84,3182,2025-09-10,Agent
+A1055,Bengaluru,Whitefield,3,1437,12870000,,16,Unfurnished,12,22,No,2.88,7141,2025-08-21,Owner
+A1015,Pune,Hinjewadi,2,991,10150000,32500.0,11,Unfurnished,9,31,Yes,0.9,4516,2025-07-11,Agent
+A1140,Ahmedabad,Chandkheda,3,1482,7230000,25500.0,16,Unfurnished,24,23,No,1.15,4213,2025-07-17,Agent
+A0529,Hyderabad,Kondapur,3,1227,10320000,34500.0,13,Semi-furnished,24,26,Yes,7.52,6953,2025-09-18,Agent
+A0013,Kolkata,Rajarhat,3,1421,12300000,36500.0,7,Furnished,10,30,Yes,1.64,8269,2025-09-07,Agent
+A1200,Kolkata,Behala,1,709,3420000,10000.0,24,Unfurnished,20,27,Yes,1.76,2351,2025-09-03,Owner
+A0368,Pune,Wakad,3,1447,7397279,36500.0,19,Furnished,7,5,Yes,0.97,8148,2025-08-02,Owner
+D0026,Kolkata,New Town,4,1955,16630000,47000.0,2,Semi-furnished,30,11,No,3.56,8007,2025-08-28,Builder
+A0692,Bengaluru,HSR Layout,3,1274,13890000,35500.0,14,Semi-furnished,30,8,Yes,2.19,5800,2025-08-01,Agent
+A0049,Ahmedabad,Bopal,4,2009,14900000,50000.0,11,Semi-furnished,27,34,Yes,0.85,3690,2025-07-06,Agent
+A0014,Chennai,OMR,3,1337,14130000,37000.0,15,Semi-furnished,22,5,Yes,0.34,1824,2025-09-09,Agent
+A0673,Hyderabad,Gachibowli,4,2035,20430000,69000.0,7,Semi-furnished,8,21,Yes,2.76,2413,2025-09-29,Owner
+A0957,Bengaluru,HSR Layout,1,450,3920000,12500.0,14,Semi-furnished,23,27,Yes,3.52,8878,2025-08-26,Agent
+A0599,Ahmedabad,Chandkheda,2,963,4920000,16500.0,4,Semi-furnished,15,16,No,1.95,5092,2025-07-05,Agent
+A1230,Bengaluru,Whitefield,2,1068,11670000,32500.0,18,Semi-furnished,30,33,No,2.47,9079,2025-09-29,Owner
+A1207,Kolkata,Behala,2,964,5310000,15000.0,9,Unfurnished,0,34,No,4.16,3565,2025-08-14,Owner
+A0621,Delhi NCR,Dwarka,2,946,14050000,43000.0,25,Unfurnished,30,15,Yes,5.99,5453,2025-08-19,Agent
+A0021,Kolkata,New Town,2,911,8660000,28000.0,15,Semi-furnished,2,32,Yes,2.16,2809,2025-09-16,Owner
+A0397,Bengaluru,Hebbal,1,504,5200000,14500.0,0,Semi-furnished,14,19,Yes,1.73,7587,2025-07-22,Agent
+A1226,Pune,Wakad,1,600,3390000,10500.0,23,Unfurnished,6,29,Yes,2.79,2250,2025-07-27,Owner
+A0682,Kolkata,Behala,1,505,2820000,9500.0,1,Furnished,3,8,Yes,0.55,9048,2025-08-02,Owner
+A0534,Bengaluru,Electronic City,3,1707,10720000,30000.0,22,Semi-furnished,20,19,Yes,10.21,2828,2025-08-10,Agent
+A0947,Ahmedabad,Chandkheda,2,1063,5170000,16000.0,20,Semi-furnished,9,25,No,1.55,4203,2025-07-12,Agent
+A0370,Kolkata,New Town,2,1061,10400000,27000.0,2,Furnished,20,9,Yes,2.3,8201,2025-08-05,Builder
+A0493,Delhi NCR,Rohini,3,1448,22620000,59500.0,12,Semi-furnished,12,14,Yes,1.47,8405,2025-09-18,Agent
+A0811,Pune,Hinjewadi,2,1095,11830000,37500.0,2,Furnished,10,11,Yes,1.42,5202,2025-09-18,Owner
+A0206,Hyderabad,Kukatpally,1,479,4090000,12500.0,4,Semi-furnished,23,29,No,2.47,7328,2025-09-26,Owner
+A0264,Pune,Wakad,1,519,3890000,11500.0,21,Unfurnished,8,34,Yes,0.91,3230,2025-08-29,Owner
+A0923,Pune,Wakad,3,1557,13190000,39000.0,2,Semi-furnished,11,28,Yes,2.71,3294,2025-07-28,Owner
+A1249,Hyderabad,Gachibowli,2,782,8100000,,11,Semi-furnished,1,5,No,0.12,6171,2025-07-05,Agent
+A1201,Bengaluru,Hebbal,3,1257,11370000,33000.0,11,Unfurnished,16,14,Yes,1.42,7413,2025-08-03,Agent
+A0836,Kolkata,Salt Lake,3,1632,11160000,33500.0,23,Semi-furnished,5,5,Yes,3.83,1993,2025-07-12,Owner
+A0018,Delhi NCR,Noida Sector 62,3,1425,12120000,32000.0,22,Furnished,8,23,Yes,1.71,5293,2025-08-30,Agent
+A1066,Bengaluru,Hebbal,2,1051,9720000,31000.0,8,Furnished,21,15,Yes,1.34,3028,2025-07-21,Agent
+A0468,Bengaluru,HSR Layout,3,1631,19210000,50500.0,5,Semi-furnished,11,34,Yes,6.71,9470,2025-08-21,Agent
+A0705,Chennai,Porur,3,1488,9760000,26500.0,17,Furnished,22,29,Yes,4.08,5140,2025-08-15,Builder
+A0535,Bengaluru,HSR Layout,3,1433,13390000,41000.0,8,Furnished,23,28,Yes,3.11,6375,2025-09-24,Owner
+A1061,Mumbai,Malad West,2,969,15680000,39500.0,1,Unfurnished,29,24,Yes,1.43,2820,2025-07-03,Agent
+A0510,Mumbai,Malad West,2,805,15440000,37000.0,1,Semi-furnished,2,17,Yes,3.72,7623,2025-07-13,Owner
+A0993,Bengaluru,HSR Layout,1,633,6290000,22500.0,14,Unfurnished,30,8,No,1.2,5346,2025-07-18,Agent
+A0116,Bengaluru,Hebbal,2,886,8180000,24000.0,9,Semi-furnished,30,34,Yes,3.44,7168,2025-07-18,Owner
+A0922,Mumbai,Andheri West,2,913,26930000,60000.0,16,Furnished,27,10,Yes,1.96,2110,2025-07-09,Builder
+A0960,Hyderabad,Kondapur,4,2063,16470000,48500.0,16,Unfurnished,0,12,Yes,0.62,4589,2025-09-13,Agent
+A0472,Hyderabad,Gachibowli,3,1542,15800000,44000.0,0,Semi-furnished,16,26,Yes,0.86,6994,2025-09-29,Agent
+A1072,Hyderabad,Kondapur,4,2038,16550000,47500.0,23,Furnished,19,19,No,0.76,8682,2025-08-27,Agent
+A0714,Delhi NCR,Rohini,2,1004,13180000,36500.0,13,Furnished,15,30,No,0.83,1826,2025-09-02,Agent
+A0158,Pune,Kharadi,2,1070,8320000,21500.0,0,Furnished,27,26,No,2.25,3649,2025-08-05,Owner
+A0878,Bengaluru,Electronic City,3,1357,9840000,26000.0,23,Furnished,22,17,Yes,1.76,2816,2025-08-12,Agent
+A0458,Chennai,Porur,2,985,9400000,26000.0,2,Semi-furnished,25,12,Yes,0.21,1916,2025-08-29,Owner
+A1236,Delhi NCR,Noida Sector 62,2,1185,12690000,35000.0,8,Unfurnished,16,34,No,1.66,7340,2025-07-20,Agent
+A0141,Pune,Kharadi,3,1524,10610000,31000.0,5,Semi-furnished,26,30,Yes,1.24,4474,2025-07-19,Agent
+A0963,Mumbai,Andheri West,2,1068,25580000,57500.0,7,Semi-furnished,29,5,Yes,1.15,7406,2025-08-18,Agent
+A0519,Bengaluru,Whitefield,2,1098,13670000,39000.0,13,Unfurnished,21,17,Yes,0.55,8909,2025-08-18,Owner
+A1165,Pune,Wakad,3,1463,12100000,33500.0,16,Semi-furnished,6,31,No,6.27,7565,2025-09-07,Owner
+A0569,Ahmedabad,Chandkheda,1,803,5030000,18000.0,6,Furnished,3,34,Yes,5.23,3421,2025-08-27,Owner
+A1248,Bengaluru,Electronic City,1,707,5780000,16500.0,17,Semi-furnished,15,17,Yes,2.61,5938,2025-07-29,Agent
+A1109,Pune,Hinjewadi,3,1335,17310000,46000.0,13,Semi-furnished,4,14,Yes,1.5,2200,2025-08-18,Agent
+A0016,Mumbai,Malad West,1,440,8080000,22000.0,14,Furnished,26,21,No,4.02,5167,2025-08-30,Agent
+A1116,Chennai,OMR,3,1253,10950000,30500.0,17,Furnished,9,19,No,0.47,7495,2025-09-24,Owner
+A0689,Chennai,OMR,3,1316,23888129,27500.0,25,Semi-furnished,4,5,Yes,1.89,7071,2025-07-01,Agent
+A0165,Pune,Baner,2,671,6640000,18500.0,13,Semi-furnished,3,20,Yes,2.34,5816,2025-07-19,Owner
+A0981,Hyderabad,Kondapur,2,1026,9430000,31000.0,18,Furnished,12,13,Yes,7.4,5035,2025-07-24,Builder
+A0109,Kolkata,New Town,2,1034,8620000,24000.0,7,Furnished,8,4,Yes,1.08,9441,2025-07-23,Builder
+A0253,Kolkata,New Town,4,1955,16630000,47000.0,2,Semi-furnished,30,11,No,3.56,8007,2025-08-28,Builder
+A0730,Mumbai,Powai,2,972,22390000,61000.0,13,Semi-furnished,6,35,Yes,1.86,8394,2025-08-19,Agent
+A0225,Mumbai,Malad West,2,947,17300000,40000.0,16,Unfurnished,16,16,Yes,3.21,6585,2025-08-19,Builder
+A0675,Bengaluru,Hebbal,3,1512,13630000,38500.0,21,Furnished,13,18,No,2.92,4820,2025-07-18,Owner
+A0749,Mumbai,Andheri West,1,461,10680000,26000.0,7,Unfurnished,5,11,Yes,3.77,5374,2025-09-23,Owner
+A0574,Mumbai,Malad West,2,781,15800000,44000.0,2,Unfurnished,9,15,Yes,3.8,3613,2025-08-24,Owner
+A0386,Delhi NCR,Noida Sector 62,2,853,10370000,,1,Furnished,13,15,Yes,1.53,3192,2025-07-02,Owner
+A0867,Pune,Kharadi,2,1143,10150000,31500.0,2,Semi-furnished,6,24,Yes,1.45,8949,2025-08-30,Agent
+A0352,Hyderabad,Gachibowli,1,536,4330000,12000.0,7,Unfurnished,4,33,Yes,2.46,3484,2025-08-22,Owner
+A0817,Delhi NCR,Gurugram Sector 56,3,1263,16020000,41500.0,0,Furnished,19,20,Yes,3.84,8025,2025-08-17,Owner
+A0024,Ahmedabad,Chandkheda,3,1369,7330000,24500.0,4,Unfurnished,6,9,No,4.06,6350,2025-09-08,Agent
+A0650,Kolkata,New Town,4,2092,17410000,46500.0,3,Semi-furnished,22,19,No,1.36,9074,2025-07-01,Agent
+A0997,Kolkata,New Town,4,2135,18080000,57500.0,1,Semi-furnished,6,32,Yes,5.02,9198,2025-07-14,Owner
+A0319,Delhi NCR,Gurugram Sector 56,2,892,8250000,22000.0,1,Unfurnished,25,11,Yes,0.2,6043,2025-09-17,Owner
+A0818,Bengaluru,HSR Layout,3,1354,16310000,49000.0,20,Semi-furnished,20,30,No,0.34,8339,2025-08-13,Owner
+A0281,Bengaluru,Electronic City,2,1213,9700000,27000.0,16,Semi-furnished,15,22,Yes,2.02,8267,2025-07-22,Agent
+A0736,Kolkata,Behala,2,997,5160000,15500.0,4,Unfurnished,26,32,Yes,1.73,3484,2025-07-15,Agent
+A0446,Chennai,OMR,3,1591,19250000,53000.0,0,Furnished,0,16,Yes,3.08,3643,2025-08-08,Owner
+A0432,Pune,Wakad,3,1133,7560000,24000.0,20,Furnished,12,32,No,0.66,4113,2025-08-05,Agent
+A0563,Chennai,Porur,2,1034,7180000,21000.0,25,Semi-furnished,18,18,Yes,5.86,4796,2025-07-13,Owner
+A1242,Bengaluru,HSR Layout,2,898,8300000,29000.0,25,Unfurnished,3,9,Yes,5.56,4258,2025-08-22,Agent
+A1098,Bengaluru,Electronic City,2,974,6900000,20000.0,18,Furnished,22,31,No,1.04,7194,2025-09-27,Agent
+D0008,Chennai,Anna Nagar,2,958,7390000,22000.0,10,Furnished,18,33,Yes,0.04,4142,2025-08-29,Owner
+A0659,Chennai,Anna Nagar,3,1349,12490000,39000.0,15,Semi-furnished,28,33,No,1.21,7030,2025-07-11,Owner
+A0940,Bengaluru,Electronic City,3,1239,7240000,18500.0,22,Unfurnished,17,16,No,0.91,6489,2025-08-27,Agent
+A0232,Ahmedabad,Chandkheda,3,1280,5020000,17500.0,23,Semi-furnished,11,6,Yes,1.21,7019,2025-09-09,Agent
+A0148,Chennai,Anna Nagar,4,1975,15980000,,25,Furnished,16,26,No,1.23,5848,2025-08-19,Owner
+A0168,Kolkata,Behala,1,440,2850000,8500.0,1,Semi-furnished,8,27,Yes,6.8,1917,2025-08-15,Agent
+A0902,Chennai,Anna Nagar,3,1590,17080000,44500.0,10,Semi-furnished,9,29,No,2.79,8621,2025-08-28,Agent
+A0071,Ahmedabad,SG Highway,1,634,5830000,23500.0,5,Semi-furnished,3,24,Yes,2.64,7928,2025-07-11,Agent
+A0464,Kolkata,Rajarhat,3,1645,14810000,51000.0,2,Furnished,24,26,Yes,6.32,7525,2025-07-29,Agent
+A0526,,SG Highway,1,659,6400000,19500.0,19,Furnished,26,6,Yes,6.4,2224,2025-07-08,Agent
+A0172,Kolkata,New Town,3,1450,10320000,36500.0,25,Unfurnished,10,15,No,0.44,8937,2025-09-08,Agent
+A0701,Kolkata,Rajarhat,2,1229,8750000,29500.0,21,Furnished,17,10,No,3.17,8144,2025-09-13,Agent
+A0169,Delhi NCR,Noida Sector 62,2,1023,15060000,37500.0,5,Semi-furnished,2,8,Yes,1.29,8444,2025-07-25,Agent
+A0265,Bengaluru,Whitefield,3,1464,21270000,52500.0,8,Semi-furnished,6,11,No,1.26,7894,2025-08-25,Agent
+A0669,Mumbai,Malad West,3,1316,26020000,60000.0,7,Unfurnished,19,15,No,4.81,7147,2025-09-21,Owner
+A0273,Bengaluru,Hebbal,2,1032,8010000,23000.0,25,Semi-furnished,28,13,Yes,4.86,7220,2025-07-26,Builder
+A0378,Hyderabad,Uppal,3,1460,9360000,27000.0,11,Semi-furnished,16,11,No,0.64,2056,2025-07-16,Agent
+A0331,Bengaluru,Hebbal,2,1114,4957439,29000.0,20,Furnished,6,23,Yes,4.28,2159,2025-08-25,Agent
+A0362,Ahmedabad,Maninagar,3,1509,10590000,33500.0,9,Semi-furnished,7,16,Yes,0.44,7315,2025-08-07,Agent
+A1145,Bengaluru,Electronic City,2,920,5910000,,18,Unfurnished,11,17,Yes,5.72,9452,2025-07-02,Owner
+A0043,Kolkata,Salt Lake,3,1284,8120000,23500.0,20,Unfurnished,6,13,Yes,1.92,6854,2025-09-12,Agent
+A1206,Hyderabad,Kukatpally,1,534,3910000,14000.0,9,Furnished,21,16,Yes,6.18,7374,2025-08-17,Agent
+A0998,Mumbai,Malad West,3,1414,23790000,53000.0,16,Furnished,9,18,Yes,1.93,4619,2025-07-03,Agent
+A0133,Ahmedabad,Chandkheda,2,952,4230000,13000.0,17,Unfurnished,11,26,Yes,1.37,4677,2025-09-24,Agent
+A0400,Kolkata,Salt Lake,4,2171,13970000,49000.0,13,Unfurnished,6,24,No,1.15,4726,2025-07-26,Agent
+A0039,Mumbai,Andheri West,4,1839,43880000,109500.0,8,Unfurnished,13,14,No,0.3,3855,2025-07-29,Agent
+A0329,Chennai,Porur,2,1104,8690000,26500.0,22,Semi-furnished,8,32,Yes,1.47,8377,2025-08-31,Owner
+A1143,Pune,Baner,2,1014,10010000,32500.0,16,Furnished,4,29,No,1.71,5331,2025-08-26,Agent
+A0796,Kolkata,New Town,3,1108,9930000,33000.0,2,Furnished,5,10,No,0.91,1898,2025-08-31,Builder
+A0271,Kolkata,New Town,3,1470,12540000,35000.0,6,Unfurnished,23,11,Yes,0.95,7718,2025-09-04,Builder
+A1056,Hyderabad,Gachibowli,3,1592,12550000,38000.0,19,Unfurnished,29,5,Yes,2.38,7643,2025-07-30,Owner
+A1122,Delhi NCR,Dwarka,3,1353,16820000,50500.0,22,Semi-furnished,11,31,Yes,0.11,2628,2025-08-13,Agent
+A0167,,Malad West,3,1487,23370000,52000.0,10,Semi-furnished,23,7,No,1.19,5680,2025-07-23,Agent
+A0588,Delhi NCR,Gurugram Sector 56,3,1347,13500000,31500.0,5,Furnished,19,35,Yes,1.93,1842,2025-08-10,Owner
+A0072,Chennai,OMR,2,1039,10970000,31500.0,2,Semi-furnished,3,32,Yes,3.53,2875,2025-07-12,Agent
+A0699,Kolkata,Behala,1,554,2410000,8000.0,1,Unfurnished,1,33,No,4.4,7625,2025-09-05,Builder
+A0774,Chennai,Porur,2,1260,9740000,28000.0,23,Semi-furnished,13,25,Yes,5.53,7912,2025-07-25,Owner
+A1029,Bengaluru,Electronic City,2,1090,9680000,28000.0,9,Semi-furnished,23,8,Yes,3.31,7045,2025-09-29,Agent
+A1202,Mumbai,Thane West,1,511,8620000,19500.0,19,Unfurnished,9,30,Yes,0.61,5706,2025-09-14,Agent
+A0375,Kolkata,New Town,1,714,5190000,16000.0,15,Semi-furnished,10,28,Yes,0.55,8244,2025-08-15,Agent
+A1035,Chennai,OMR,4,2107,32160000,92000.0,9,Furnished,11,31,Yes,2.69,4735,2025-08-21,Agent
+A0317,Chennai,OMR,2,1147,11500000,35500.0,13,Semi-furnished,25,26,Yes,0.32,4357,2025-09-26,Agent
+A0935,Hyderabad,Kukatpally,2,852,5060000,16500.0,16,Semi-furnished,29,35,Yes,2.31,2379,2025-09-24,Owner
+A0005,Kolkata,Salt Lake,2,824,3489032,19500.0,17,Unfurnished,12,16,Yes,3.16,6342,2025-08-11,Agent
+A0409,Mumbai,Thane West,1,769,15040000,34500.0,5,Furnished,1,5,Yes,4.78,8768,2025-08-25,Owner
+A0651,Delhi NCR,Noida Sector 62,2,1068,11770000,30000.0,6,Furnished,24,5,No,1.96,8223,2025-07-23,Agent
+A0512,Hyderabad,Kukatpally,2,1110,8490000,23500.0,10,Semi-furnished,21,18,Yes,0.9,2762,2025-08-12,Builder
+A0737,Pune,Hinjewadi,1,593,6170000,16000.0,18,Semi-furnished,28,12,Yes,2.31,8828,2025-08-06,Owner
+A0782,Chennai,Velachery,4,2156,18690000,57000.0,10,Furnished,12,34,Yes,2.43,1919,2025-07-28,Owner
+A0732,Delhi NCR,Noida Sector 62,1,667,6440000,18500.0,15,Semi-furnished,2,25,Yes,1.02,4717,2025-07-01,Owner
+A0713,Delhi NCR,Dwarka,3,1328,11048377,,17,Semi-furnished,30,30,No,3.35,6881,2025-09-02,Builder
+A0364,Delhi NCR,Gurugram Sector 56,2,972,6350000,16500.0,19,Semi-furnished,13,15,Yes,1.44,4346,2025-09-27,Builder
+A0872,Pune,Baner,2,995,11130000,39000.0,8,Semi-furnished,15,9,Yes,1.78,4253,2025-07-15,Agent
+A1126,Kolkata,Rajarhat,4,2157,13380000,47500.0,16,Unfurnished,6,27,Yes,1.04,6881,2025-09-14,Agent
+A0095,Ahmedabad,Maninagar,3,1371,5870000,17000.0,21,Unfurnished,8,27,Yes,3.01,2445,2025-07-04,Builder
+A0096,Pune,Baner,4,2042,17390000,48000.0,23,Unfurnished,12,26,No,2.08,6634,2025-09-28,Agent
+A0624,Kolkata,Behala,3,1376,9240000,26500.0,21,Furnished,13,21,No,1.25,5012,2025-09-29,Owner
+A0373,Delhi NCR,Dwarka,2,1002,17410000,45500.0,4,Furnished,18,7,Yes,4.47,6800,2025-07-09,Agent
+A0359,Ahmedabad,Chandkheda,3,1474,9910000,31500.0,9,Furnished,16,15,Yes,2.72,4218,2025-08-26,Agent
+A0524,Kolkata,Rajarhat,2,855,6480000,19000.0,16,Semi-furnished,21,10,Yes,1.15,3358,2025-09-19,Owner
+A0726,Bengaluru,Electronic City,1,758,5700000,15000.0,3,Semi-furnished,28,7,No,3.97,5480,2025-08-22,Agent
+A0059,Ahmedabad,Maninagar,3,1578,6900000,20500.0,18,Unfurnished,4,12,No,4.44,4194,2025-07-24,Builder
+A0431,Bengaluru,HSR Layout,1,687,6420000,16000.0,6,Furnished,3,11,Yes,0.92,5832,2025-08-31,Agent
+D0013,Pune,Wakad,3,1447,7397279,36500.0,19,Furnished,7,5,Yes,0.97,8148,2025-08-02,Owner
+A0398,Kolkata,Rajarhat,4,1784,13270000,44000.0,2,Unfurnished,29,32,No,2.75,6958,2025-07-10,Owner
+A0025,Mumbai,Andheri West,2,904,19700000,,12,Semi-furnished,1,28,No,5.89,4737,2025-07-24,Agent
+A0719,Chennai,OMR,4,2010,18070000,49500.0,19,Unfurnished,28,29,Yes,5.54,8871,2025-09-13,Agent
+A0348,Pune,Kharadi,1,553,3870000,12500.0,6,Unfurnished,27,16,Yes,1.33,4118,2025-09-13,Owner
+A1118,Delhi NCR,Noida Sector 62,3,1304,12500000,33000.0,7,Unfurnished,13,4,Yes,4.45,7933,2025-08-30,Agent
+A0245,Pune,Baner,3,1718,13450000,40500.0,23,Semi-furnished,23,5,Yes,2.05,8808,2025-07-25,Owner
+A0026,Ahmedabad,Chandkheda,3,1212,5900000,20500.0,3,Unfurnished,21,35,Yes,1.73,3174,2025-07-17,Agent
+A0752,Mumbai,Andheri West,3,1333,30340000,78000.0,18,Semi-furnished,0,16,Yes,2.71,7061,2025-09-02,Agent
+A0704,Ahmedabad,Bopal,3,1542,14240000,43000.0,1,Furnished,28,5,Yes,4.01,4257,2025-07-25,Builder
+A0223,Bengaluru,HSR Layout,2,1008,9650000,25500.0,10,Semi-furnished,8,19,No,0.84,6727,2025-09-17,Builder
+A1204,Hyderabad,Kondapur,3,1646,16910000,53500.0,6,Unfurnished,17,26,Yes,4.93,8431,2025-07-03,Agent
+A0106,Bengaluru,HSR Layout,3,1415,13570000,39000.0,6,Semi-furnished,9,25,Yes,5.91,2662,2025-09-01,Agent
+A1136,Chennai,Velachery,3,1296,10110000,32000.0,21,Furnished,11,19,No,0.28,3515,2025-07-07,Owner
+A0131,Bengaluru,Hebbal,2,928,6640000,17000.0,25,Semi-furnished,16,18,No,2.47,2327,2025-08-28,Owner
+A0154,Chennai,Porur,3,1419,10140000,29500.0,22,Semi-furnished,6,19,No,4.45,3151,2025-07-12,Owner
+A0937,Ahmedabad,Bopal,3,1225,8910000,29500.0,20,Semi-furnished,22,26,Yes,3.14,2087,2025-09-04,Owner
+A1224,Delhi NCR,Gurugram Sector 56,2,939,8640000,23500.0,21,Semi-furnished,11,22,Yes,1.54,7157,2025-09-04,Agent
+A0417,Chennai,OMR,1,549,6730000,20500.0,4,Semi-furnished,27,14,Yes,1.75,6881,2025-08-05,Owner
+A1052,Chennai,Porur,2,922,7390000,18500.0,4,Unfurnished,0,33,Yes,2.27,2564,2025-08-29,Builder
+A0433,Kolkata,Behala,2,1049,5740000,17500.0,12,Semi-furnished,0,29,Yes,1.53,8474,2025-07-11,Agent
+D0014,Mumbai,Thane West,2,1019,22610000,63000.0,4,Semi-furnished,12,10,No,1.03,9447,2025-07-04,Agent
+D0024,Hyderabad,Gachibowli,2,956,11340000,35000.0,4,Semi-furnished,4,27,No,1.14,7518,2025-09-10,Builder
+A0076,Kolkata,New Town,3,1407,14760000,45000.0,5,Semi-furnished,7,5,Yes,0.61,3129,2025-08-30,Owner
+A0037,Pune,Baner,3,1413,12460000,37000.0,11,Semi-furnished,14,16,No,1.92,8304,2025-09-27,Agent
+A1119,Kolkata,New Town,1,556,4640000,17000.0,19,Unfurnished,17,33,Yes,1.83,9242,2025-08-18,Agent
+A0610,Bengaluru,Electronic City,1,685,4210000,11000.0,5,Unfurnished,28,23,Yes,2.4,5815,2025-07-06,Agent
+A0768,Pune,Baner,1,803,6960000,22500.0,6,Semi-furnished,3,35,Yes,5.43,3173,2025-07-21,Agent
+A1050,Bengaluru,Hebbal,1,644,5190000,16000.0,20,Furnished,23,33,Yes,7.26,7337,2025-07-26,Agent
+A0396,Bengaluru,HSR Layout,3,1569,17340000,53500.0,11,Semi-furnished,12,23,Yes,3.54,6712,2025-08-30,Owner
+A0507,Mumbai,Thane West,3,1354,24760000,58000.0,9,Semi-furnished,25,10,Yes,3.71,3639,2025-07-13,Agent
+A0743,Kolkata,New Town,3,1431,12210000,34000.0,0,Semi-furnished,19,21,Yes,1.21,4511,2025-08-10,Agent
+A0200,Mumbai,Thane West,2,881,16890000,42000.0,17,Unfurnished,19,4,Yes,1.93,9423,2025-09-04,Builder
+A0934,Bengaluru,Hebbal,4,2234,28480000,94000.0,9,Semi-furnished,1,31,No,3.39,2495,2025-07-06,Builder
+A0135,Delhi NCR,Gurugram Sector 56,2,929,4376015,17500.0,6,Unfurnished,12,30,No,1.7,3045,2025-08-22,Agent
+A0916,Mumbai,Powai,2,1091,25810000,72000.0,22,Semi-furnished,17,28,Yes,1.64,5082,2025-07-24,Agent
+A0260,Ahmedabad,Chandkheda,2,1060,6400000,21500.0,0,Semi-furnished,6,15,Yes,2.7,6229,2025-08-30,Owner
+A0335,Bengaluru,Whitefield,2,1162,12620000,37000.0,24,Furnished,26,7,No,3.83,2627,2025-08-07,Agent
+A0657,Bengaluru,Hebbal,2,1316,10910000,28500.0,13,Unfurnished,8,16,Yes,2.31,5675,2025-08-13,Owner
+A0004,Pune,Wakad,1,605,4500000,15500.0,21,Unfurnished,14,6,Yes,2.27,7396,2025-08-16,Builder
+A0586,Kolkata,New Town,1,563,4990000,13000.0,22,Furnished,11,28,Yes,0.66,7409,2025-09-19,Agent
+A0211,Kolkata,Behala,2,820,3890000,13500.0,20,Furnished,1,17,Yes,2.32,6416,2025-08-26,Owner
+A0197,Kolkata,Behala,3,1441,9050000,35000.0,11,Semi-furnished,1,11,Yes,2.0,6464,2025-09-11,Agent
+A0644,Kolkata,New Town,1,735,7600000,21000.0,2,Furnished,4,13,Yes,2.57,3627,2025-08-02,Agent
+A0921,Kolkata,Rajarhat,2,865,6390000,22000.0,19,Semi-furnished,18,32,Yes,1.0,3698,2025-07-29,Agent
+A0642,Kolkata,New Town,1,591,5220000,15000.0,10,Furnished,2,10,Yes,0.21,5960,2025-09-22,Agent
+A0027,Ahmedabad,Bopal,3,1290,8490000,28500.0,11,Furnished,28,7,Yes,7.32,4216,2025-08-11,Agent
+A0325,Hyderabad,Kondapur,3,1457,11800000,36500.0,1,Semi-furnished,20,26,No,3.07,2208,2025-08-17,Owner
+A0447,Kolkata,Salt Lake,3,1379,10350000,,12,Semi-furnished,7,18,Yes,3.6,4978,2025-09-28,Agent
+A0549,Pune,Wakad,2,1004,9030000,23500.0,0,Furnished,16,9,Yes,1.36,3093,2025-08-28,Agent
+A1181,Ahmedabad,SG Highway,3,1483,12520000,36500.0,23,Semi-furnished,26,8,Yes,1.26,7247,2025-08-30,Agent
+A0666,Mumbai,Andheri West,3,1484,41410000,89000.0,8,Furnished,8,4,No,2.54,7708,2025-07-19,Agent
+A0062,Pune,Baner,1,689,8170000,25000.0,6,Furnished,26,8,No,3.45,3312,2025-09-03,Owner
+A0410,Delhi NCR,Gurugram Sector 56,3,1353,14330000,39500.0,7,Semi-furnished,24,6,Yes,1.96,5502,2025-07-16,Owner
+A1078,Hyderabad,Uppal,3,1352,9090000,26000.0,14,Semi-furnished,2,10,Yes,2.25,6641,2025-07-27,Agent
+A1046,Ahmedabad,SG Highway,2,776,7500000,22500.0,0,Semi-furnished,6,13,Yes,0.4,8285,2025-09-01,Owner
+A0340,Mumbai,Powai,3,1350,37440000,84000.0,9,Semi-furnished,3,20,No,0.43,8037,2025-07-16,Agent
+A0527,Ahmedabad,Chandkheda,1,598,3830000,11500.0,18,Semi-furnished,13,18,No,1.04,8766,2025-07-01,Agent
+A0740,Pune,Wakad,3,1449,16680000,54500.0,5,Unfurnished,26,17,No,0.71,8902,2025-08-01,Owner
+A0390,Bengaluru,Whitefield,3,1103,11110000,29000.0,25,Unfurnished,20,18,No,1.55,6895,2025-08-19,Agent
+A0819,Delhi NCR,Gurugram Sector 56,3,1055,10700000,29000.0,3,Unfurnished,5,26,Yes,2.48,8791,2025-08-16,Owner
+A0858,Ahmedabad,Chandkheda,1,620,3160000,10500.0,11,Semi-furnished,11,32,Yes,4.84,2022,2025-08-01,Agent
+A0453,Hyderabad,Gachibowli,3,1526,16600000,52500.0,20,Semi-furnished,19,17,No,1.36,3961,2025-09-05,Builder
+A0494,Ahmedabad,Bopal,4,2212,18620000,58500.0,15,Semi-furnished,0,16,No,0.32,7149,2025-08-18,Owner
+A0250,Ahmedabad,Maninagar,2,915,5700000,19000.0,16,Unfurnished,14,27,Yes,0.04,5627,2025-08-03,Builder
+A0537,Hyderabad,Gachibowli,2,1038,10800000,29000.0,11,Furnished,6,14,No,2.49,8117,2025-09-23,Agent
+A0962,Chennai,Anna Nagar,2,1208,10990000,31000.0,0,Unfurnished,27,20,No,1.01,6473,2025-09-22,Owner
+A0009,Hyderabad,Uppal,3,1303,9510000,31000.0,2,Semi-furnished,16,32,No,8.21,5797,2025-09-11,Owner
+A0789,Hyderabad,Kondapur,2,999,8160000,27500.0,3,Semi-furnished,23,24,Yes,4.6,2716,2025-08-18,Owner
+A0931,Hyderabad,Gachibowli,2,922,11170000,35000.0,7,Furnished,28,25,Yes,3.27,8722,2025-07-08,Owner
+A1091,Bengaluru,Hebbal,1,613,4210000,10500.0,8,Semi-furnished,24,24,Yes,3.35,8576,2025-07-19,Owner
+A0301,Mumbai,Powai,2,1020,20880000,57500.0,13,Unfurnished,23,31,Yes,4.17,3446,2025-07-18,Agent
+A0715,Hyderabad,Uppal,3,1458,12350000,40500.0,7,Furnished,29,26,No,2.57,2878,2025-08-15,Agent
+A0888,Ahmedabad,SG Highway,3,1598,11210000,37000.0,13,Furnished,21,20,Yes,2.32,8417,2025-09-23,Agent
+A0128,Hyderabad,Kukatpally,2,1077,8860000,23000.0,1,Semi-furnished,22,19,Yes,3.34,2915,2025-09-12,Agent
+A0075,Hyderabad,Uppal,2,1070,6030000,18000.0,17,Unfurnished,15,25,Yes,2.2,8222,2025-09-27,Agent
+A0611,Bengaluru,Whitefield,3,1372,16880000,43500.0,8,Furnished,14,14,Yes,3.51,2847,2025-09-09,Agent
+A0955,Chennai,Velachery,3,1565,11480000,29000.0,23,Semi-furnished,17,20,Yes,2.62,5424,2025-07-19,Agent
+A0058,Ahmedabad,Bopal,2,1062,7710000,21000.0,6,Semi-furnished,15,33,Yes,1.79,7857,2025-07-16,Agent
+A1074,Mumbai,Andheri West,3,1480,38620000,95000.0,7,Unfurnished,29,13,No,4.34,4454,2025-07-28,Agent
+A0089,Kolkata,Rajarhat,3,1465,10970000,35500.0,15,Furnished,1,27,No,0.5,7860,2025-08-11,Agent
+A1189,Hyderabad,Kondapur,1,746,7570000,21000.0,7,Semi-furnished,22,10,Yes,0.29,2613,2025-09-29,Builder
+A0298,Ahmedabad,Maninagar,1,380,2330000,7000.0,25,Semi-furnished,14,26,No,2.39,5796,2025-07-16,Owner
+A1172,Hyderabad,Kondapur,4,2053,16930000,48000.0,13,Furnished,30,11,Yes,3.64,9156,2025-08-09,Builder
+A0218,Delhi NCR,Noida Sector 62,1,627,7650000,17500.0,2,Semi-furnished,16,11,Yes,4.22,2974,2025-07-02,Builder
+A1087,Chennai,Porur,2,948,6810000,18500.0,4,Semi-furnished,21,14,No,3.83,2013,2025-08-13,Owner
+A0771,Kolkata,Rajarhat,2,1301,10370000,29000.0,5,Semi-furnished,14,32,Yes,2.3,5207,2025-08-07,Agent
+A1174,Delhi NCR,Gurugram Sector 56,2,980,7780000,18000.0,24,Unfurnished,7,24,Yes,5.98,4183,2025-07-30,Owner
+A0345,Chennai,OMR,1,554,5560000,16000.0,0,Unfurnished,0,5,Yes,0.91,2692,2025-08-02,Owner
+A0868,Chennai,Porur,2,1001,10000000,27000.0,5,Semi-furnished,24,17,No,2.89,6798,2025-07-07,Agent
+A1152,Delhi NCR,Gurugram Sector 56,3,1182,10410000,26000.0,22,Semi-furnished,10,13,Yes,2.15,5180,2025-09-01,Agent
+A0415,Mumbai,Thane West,2,1159,11800789,50500.0,21,Semi-furnished,6,22,No,1.02,7565,2025-09-18,Agent
+A1219,Hyderabad,Kukatpally,2,1104,9060000,,0,Furnished,15,21,Yes,5.05,9264,2025-08-27,Owner
+A0747,Ahmedabad,Maninagar,3,1535,9970000,34500.0,7,Semi-furnished,1,16,Yes,1.57,3824,2025-08-27,Owner
+A0620,Delhi NCR,Rohini,2,882,13700000,37000.0,10,Furnished,13,34,Yes,3.51,4490,2025-09-28,Owner
+A1133,Delhi NCR,Noida Sector 62,3,1561,14900000,43000.0,2,Semi-furnished,27,30,No,1.74,4823,2025-08-18,Agent
+A1090,Kolkata,New Town,3,1179,9350000,29500.0,5,Unfurnished,11,35,No,0.59,4448,2025-08-14,Agent
+A0761,Pune,Hinjewadi,3,1311,11360000,38000.0,21,Unfurnished,2,17,Yes,6.85,2541,2025-08-24,Owner
+A0411,Kolkata,New Town,2,999,11220000,34500.0,0,Semi-furnished,10,22,Yes,5.04,3639,2025-08-30,Owner
+A0927,Delhi NCR,Gurugram Sector 56,2,994,7390000,22000.0,4,Furnished,24,35,Yes,3.1,6044,2025-07-08,Agent
+A0870,Bengaluru,Electronic City,2,1211,8850000,28500.0,16,Semi-furnished,15,29,Yes,1.61,2315,2025-09-20,Agent
+A0267,Kolkata,Salt Lake,3,1483,11130000,34000.0,3,Semi-furnished,3,29,No,0.75,4595,2025-07-08,Builder
+A0007,Delhi NCR,Gurugram Sector 56,4,2007,15720000,43500.0,24,Unfurnished,17,16,Yes,1.71,8607,2025-08-23,Agent
+A0508,Kolkata,Rajarhat,4,2265,15930000,51000.0,21,Semi-furnished,0,4,Yes,4.31,4018,2025-07-29,Agent
+A0123,Kolkata,New Town,2,1079,8950000,26500.0,8,Furnished,11,19,Yes,1.18,5179,2025-08-27,Owner
+A0721,Pune,Hinjewadi,1,586,5930000,16000.0,11,Semi-furnished,1,29,No,5.04,7208,2025-09-20,Agent
+A0139,Pune,Kharadi,2,1139,8530000,23500.0,8,Semi-furnished,2,10,No,1.93,8760,2025-09-26,Owner
+A0164,Mumbai,Thane West,3,1582,34810000,74500.0,2,Semi-furnished,0,23,Yes,1.25,3172,2025-09-03,Owner
+A1045,Bengaluru,HSR Layout,2,934,8550000,19000.0,16,Furnished,12,19,Yes,4.72,9479,2025-08-07,Owner
+A0795,Chennai,Velachery,2,962,7030000,18000.0,12,Semi-furnished,25,23,Yes,1.51,6428,2025-09-20,Agent
+A0596,Mumbai,Thane West,3,1550,30620000,75500.0,16,Semi-furnished,4,35,Yes,1.88,3040,2025-07-22,Builder
+A1121,Ahmedabad,Maninagar,3,1435,10470000,38500.0,1,Furnished,27,13,No,0.52,2517,2025-09-27,Builder
+A0044,Delhi NCR,Dwarka,2,805,11650000,31500.0,8,Semi-furnished,25,8,Yes,1.24,9064,2025-07-27,Builder
+A0829,Pune,Baner,2,1039,9670000,30500.0,10,Semi-furnished,14,35,No,5.27,5715,2025-07-03,Agent
+A0816,Delhi NCR,Gurugram Sector 56,2,907,8060000,26000.0,4,Semi-furnished,5,33,Yes,3.53,9030,2025-07-26,Builder
+A0744,Mumbai,Thane West,3,1560,25950000,67000.0,1,Semi-furnished,5,29,Yes,3.61,6323,2025-09-07,Owner
+A0320,Mumbai,Malad West,3,1374,26660000,65000.0,3,Semi-furnished,2,19,No,2.64,5923,2025-08-23,Agent
+A1129,Chennai,Anna Nagar,2,946,8180000,24500.0,12,Semi-furnished,19,34,Yes,3.56,2955,2025-07-18,Builder
+A0978,Kolkata,New Town,1,655,5790000,20000.0,21,Semi-furnished,10,26,No,6.62,3803,2025-07-13,Owner
+A1077,Mumbai,Andheri West,2,818,15920000,35500.0,20,Furnished,12,20,Yes,2.49,2083,2025-08-20,Owner
+A0295,Kolkata,Salt Lake,2,1126,9050000,28000.0,13,Unfurnished,15,15,Yes,3.03,1855,2025-09-08,Builder
+A0233,Delhi NCR,Dwarka,3,1466,19100000,50500.0,13,Semi-furnished,28,34,Yes,1.26,1922,2025-08-27,Agent
+A1040,Pune,Baner,2,1173,20499222,36500.0,11,Furnished,3,33,Yes,2.2,3089,2025-09-19,Agent
+A0658,Chennai,Velachery,2,968,6380000,16000.0,25,Semi-furnished,27,29,Yes,1.42,9311,2025-07-16,Agent
+A0548,Chennai,Anna Nagar,2,938,8650000,22500.0,1,Semi-furnished,10,19,Yes,7.73,1920,2025-07-21,Owner
+A0020,Ahmedabad,SG Highway,2,920,7510000,27500.0,6,Furnished,16,16,Yes,3.53,6904,2025-08-19,Owner
+A0451,Mumbai,Malad West,4,1965,25460000,70500.0,10,Semi-furnished,14,14,Yes,0.85,8584,2025-07-22,Owner
+A0748,Kolkata,New Town,2,892,9720000,24000.0,8,Semi-furnished,15,22,Yes,6.36,3285,2025-08-29,Owner
+A0559,Delhi NCR,Rohini,2,738,7630000,19500.0,22,Unfurnished,8,6,Yes,1.12,2030,2025-08-02,Agent
+A1196,Delhi NCR,Rohini,2,1041,13470000,38500.0,10,Unfurnished,30,22,Yes,3.48,5586,2025-09-23,Owner
+A0758,Delhi NCR,Dwarka,2,857,11930000,26500.0,13,Semi-furnished,3,33,Yes,2.43,9190,2025-09-28,Agent
+A1104,Mumbai,Malad West,3,1597,37190000,92000.0,9,Furnished,22,16,Yes,7.44,6309,2025-09-25,Owner
+A0996,Pune,Baner,3,1444,12660000,31500.0,20,Unfurnished,19,28,No,1.81,7992,2025-09-03,Owner
+A0639,Pune,Baner,4,1989,15710000,34500.0,13,Semi-furnished,8,19,Yes,4.13,1948,2025-07-15,Agent
+A0984,Delhi NCR,Gurugram Sector 56,2,1317,10650000,29500.0,16,Semi-furnished,13,7,Yes,3.1,8785,2025-08-18,Builder
+A0138,Chennai,Porur,3,1317,11990000,32500.0,25,Furnished,21,10,Yes,0.92,9106,2025-08-24,Owner
+A0485,Pune,Wakad,4,1958,16830000,45500.0,6,Semi-furnished,3,30,No,1.51,8282,2025-07-25,Owner
+D0011,Hyderabad,Kondapur,2,999,8160000,27500.0,3,Semi-furnished,23,24,Yes,4.6,2716,2025-08-18,Owner
+A0573,Hyderabad,Kukatpally,2,973,7460000,19000.0,3,Unfurnished,6,16,Yes,3.05,8145,2025-08-06,Owner
+A0186,Chennai,Porur,1,553,5070000,16000.0,16,Semi-furnished,6,28,No,3.62,9211,2025-08-26,Agent
+A1039,Kolkata,Rajarhat,2,1198,7040000,21500.0,1,Semi-furnished,25,34,Yes,0.05,7574,2025-07-30,Agent
+A0518,Chennai,OMR,3,1422,17010000,47000.0,18,Unfurnished,6,29,Yes,0.39,3266,2025-09-24,Agent
+A1209,Bengaluru,Whitefield,4,2058,32010000,88000.0,0,Semi-furnished,28,34,Yes,2.55,5171,2025-07-08,Builder
+A1075,Pune,Wakad,2,1129,7350000,21000.0,11,Semi-furnished,1,31,Yes,2.43,1949,2025-07-05,Builder
+A0652,Pune,Baner,2,1087,10860000,31500.0,12,Semi-furnished,30,24,Yes,0.65,9493,2025-09-07,Owner
+A0509,Mumbai,Thane West,3,1427,25890000,69500.0,14,Semi-furnished,7,11,Yes,1.15,7659,2025-08-03,Builder
+A1199,Delhi NCR,Dwarka,4,2260,30620000,72500.0,13,Semi-furnished,4,19,No,1.69,2496,2025-09-26,Agent
+A0707,Bengaluru,Hebbal,3,1525,15870000,35000.0,11,Furnished,30,27,Yes,12.73,7052,2025-08-10,Owner
+A0328,Chennai,Porur,3,1365,11180000,28000.0,18,Furnished,9,12,Yes,8.35,6647,2025-09-01,Agent
+A0318,Kolkata,Salt Lake,1,592,3510000,12000.0,18,Unfurnished,30,31,Yes,1.01,2381,2025-07-11,Owner
+A1049,Delhi NCR,Rohini,2,889,11230000,30000.0,13,Semi-furnished,20,20,No,0.63,2669,2025-08-14,Owner
+A0499,Delhi NCR,Noida Sector 62,2,986,10000000,29500.0,0,Semi-furnished,30,21,No,2.55,2993,2025-09-18,Agent
+A1223,Hyderabad,Kukatpally,1,610,5550000,19000.0,13,Furnished,16,28,Yes,3.47,6657,2025-07-01,Agent
+A0792,Delhi NCR,Gurugram Sector 56,3,1429,10840000,30000.0,7,Unfurnished,26,4,No,8.95,9396,2025-08-13,Agent
+A0864,Chennai,Porur,2,1319,9650000,24000.0,7,Unfurnished,7,12,Yes,1.89,3673,2025-09-09,Builder
+A0480,Delhi NCR,Rohini,3,1486,20850000,56000.0,10,Unfurnished,17,31,No,0.38,5072,2025-08-26,Owner
+A0339,Delhi NCR,Dwarka,2,791,13280000,32000.0,20,Unfurnished,12,16,Yes,6.47,4173,2025-07-31,Builder
+A1096,Hyderabad,Uppal,2,1072,6770000,22500.0,22,Furnished,3,20,Yes,3.36,4514,2025-07-02,Agent
+A0759,Kolkata,Behala,2,1227,6470000,22000.0,11,Furnished,21,28,Yes,2.39,6356,2025-08-07,Agent
+A0849,Kolkata,Rajarhat,2,1008,7870000,26500.0,0,Furnished,21,17,Yes,0.91,7481,2025-07-24,Builder
+A0149,Ahmedabad,Chandkheda,3,1496,9020000,26500.0,2,Semi-furnished,8,19,Yes,1.2,1844,2025-08-15,Owner
+A1026,Pune,Hinjewadi,3,1564,17050000,53000.0,21,Unfurnished,19,19,Yes,3.22,6650,2025-07-29,Agent
+A1175,Chennai,Anna Nagar,3,1516,15130000,47000.0,19,Semi-furnished,24,15,Yes,6.91,7732,2025-07-16,Owner
+A0587,Ahmedabad,Chandkheda,2,1052,6080000,18000.0,7,Semi-furnished,21,26,No,0.2,8146,2025-07-02,Agent
+A0907,Ahmedabad,Chandkheda,1,454,2270000,7500.0,5,Furnished,24,26,Yes,1.58,8445,2025-08-13,Agent
+A0247,Ahmedabad,Bopal,1,652,3290000,11000.0,25,Semi-furnished,8,5,Yes,1.29,5945,2025-08-14,Agent
+A0366,Kolkata,Rajarhat,3,1121,7580000,24500.0,15,Furnished,14,11,Yes,3.89,9365,2025-09-10,Agent
+A1110,Chennai,Anna Nagar,2,983,10570000,30000.0,3,Unfurnished,24,29,Yes,1.74,4955,2025-09-06,Agent
+A0523,Hyderabad,Kondapur,3,1376,13920000,39500.0,7,Semi-furnished,20,14,Yes,3.2,4403,2025-09-08,Builder
+A0889,Mumbai,Powai,3,1496,41740000,121000.0,15,Semi-furnished,24,23,No,1.1,7729,2025-08-13,Owner
+A0883,Hyderabad,Uppal,2,1037,6490000,20000.0,5,Semi-furnished,2,16,Yes,0.89,7994,2025-09-15,Owner
+A0199,Delhi NCR,Rohini,3,1509,15520000,46000.0,11,Unfurnished,5,20,No,2.24,6375,2025-07-31,Agent
+A1186,Mumbai,Andheri West,1,559,11270000,26000.0,18,Unfurnished,4,17,Yes,2.34,6642,2025-07-19,Agent
+A0557,Pune,Wakad,2,938,6510000,19500.0,17,Semi-furnished,23,30,Yes,2.4,8022,2025-08-23,Agent
+A0656,Mumbai,Andheri West,1,755,16980000,47500.0,25,Semi-furnished,10,23,Yes,1.56,5375,2025-07-10,Agent
+A0880,Kolkata,Behala,2,955,5070000,17000.0,23,Semi-furnished,3,10,No,2.4,5362,2025-07-23,Owner
+A0566,Pune,Kharadi,2,874,5730000,17500.0,16,Semi-furnished,26,34,Yes,4.41,4342,2025-08-01,Owner
+A0484,Ahmedabad,Bopal,3,1545,10840000,36000.0,11,Semi-furnished,1,31,Yes,3.55,5504,2025-09-01,Owner
+A0159,Hyderabad,Uppal,1,518,3140000,9000.0,14,Semi-furnished,7,17,Yes,5.31,7139,2025-09-05,Owner
+A0316,Mumbai,Powai,1,487,10290000,24500.0,6,Unfurnished,25,22,Yes,9.59,8224,2025-07-15,Agent
+A0257,Kolkata,Rajarhat,3,1327,8800000,27500.0,24,Furnished,20,12,No,2.12,6318,2025-09-10,Builder
+A0826,Hyderabad,Kukatpally,1,606,4450000,14000.0,12,Unfurnished,9,22,Yes,3.19,6453,2025-09-29,Owner
+A0385,Ahmedabad,Maninagar,3,1541,9890000,33500.0,5,Unfurnished,15,13,Yes,4.04,9049,2025-08-05,Owner
+A0178,Ahmedabad,Maninagar,3,1375,7080000,20000.0,18,Semi-furnished,17,19,No,1.03,6685,2025-09-18,Agent
+A0541,Ahmedabad,Chandkheda,2,989,2440780,12000.0,16,Unfurnished,27,5,No,7.88,6819,2025-07-26,Owner
+A0315,Hyderabad,Kukatpally,2,961,9520000,26500.0,11,Furnished,17,11,Yes,3.73,8821,2025-08-24,Owner
+A0358,Chennai,Porur,3,1260,4616178,22000.0,14,Furnished,19,32,Yes,0.5,5141,2025-07-29,Agent
+A0299,Hyderabad,Kukatpally,2,827,4970000,,24,Unfurnished,15,14,Yes,4.02,8605,2025-08-06,Builder
+A0456,Chennai,OMR,3,1554,17160000,49000.0,9,Semi-furnished,0,32,Yes,2.91,5642,2025-09-08,Builder
+A0604,Delhi NCR,Gurugram Sector 56,1,986,10710000,27000.0,14,Semi-furnished,22,15,Yes,1.66,6032,2025-07-26,Agent
+A0528,Hyderabad,Kukatpally,3,1398,8450000,26500.0,15,Semi-furnished,23,16,No,3.4,3216,2025-08-13,Agent
+A1062,Chennai,OMR,3,1346,12980000,37000.0,15,Semi-furnished,14,35,Yes,2.03,7326,2025-09-10,Owner
+A0160,Pune,Wakad,3,1410,11540000,32000.0,5,Unfurnished,6,23,Yes,3.27,2729,2025-09-14,Agent
+A0663,Ahmedabad,SG Highway,2,971,9450000,34000.0,0,Furnished,14,21,Yes,1.5,8300,2025-07-10,Agent
+A0361,Ahmedabad,Bopal,2,908,6160000,19000.0,1,Unfurnished,11,33,Yes,0.75,8284,2025-07-05,Agent
+A0203,Bengaluru,Electronic City,2,1044,7660000,,2,Furnished,25,4,Yes,3.09,6657,2025-08-16,Agent
+A0649,Bengaluru,HSR Layout,3,1713,15830000,45500.0,12,Semi-furnished,26,6,Yes,2.43,8217,2025-08-12,Builder
+A0113,Kolkata,Salt Lake,2,887,5790000,21000.0,10,Unfurnished,15,23,Yes,10.79,9377,2025-07-13,Owner
+A0638,Kolkata,Salt Lake,2,1137,8570000,26000.0,12,Semi-furnished,2,35,Yes,5.36,7800,2025-09-04,Agent
+A0308,Delhi NCR,Rohini,3,1378,18360000,49000.0,17,Furnished,5,25,Yes,0.22,5843,2025-07-19,Owner
+A0603,,Hebbal,1,693,6400000,16500.0,15,Furnished,12,32,No,2.49,6266,2025-09-05,Builder
+A0423,Chennai,Porur,3,1639,6651157,33500.0,7,Semi-furnished,10,16,Yes,2.17,8210,2025-07-05,Owner
+A1238,Mumbai,Malad West,3,1118,18190000,45000.0,10,Furnished,9,10,Yes,3.9,3956,2025-07-11,Agent
+A0886,Mumbai,Malad West,1,558,6880000,14500.0,9,Unfurnished,23,21,Yes,1.95,2465,2025-09-20,Owner
+A0460,Kolkata,Behala,3,1370,7670000,21000.0,4,Furnished,30,9,Yes,2.93,3233,2025-08-27,Agent
+A0636,Mumbai,Thane West,1,750,12230000,34000.0,7,Semi-furnished,20,6,No,3.84,4426,2025-07-13,Builder
+A0653,Bengaluru,Hebbal,2,976,8340000,23500.0,6,Furnished,19,32,No,2.81,2226,2025-09-23,Agent
+A0450,Bengaluru,Hebbal,2,787,5340000,16000.0,20,Unfurnished,15,19,Yes,3.12,8199,2025-09-09,Owner
+A1085,Hyderabad,Gachibowli,4,1922,20690000,79000.0,6,Semi-furnished,10,29,Yes,1.32,4358,2025-08-16,Agent
+A0081,Pune,Baner,1,502,5080000,16000.0,22,Furnished,18,28,Yes,1.5,4873,2025-09-03,Owner
+A0698,Kolkata,New Town,3,1260,9770000,37000.0,19,Semi-furnished,9,14,Yes,1.5,8171,2025-08-28,Builder
+A0216,Kolkata,Behala,3,1535,9210000,26000.0,17,Furnished,29,5,No,4.04,2230,2025-09-04,Builder
+A0942,Hyderabad,Kukatpally,1,678,5530000,17000.0,7,Unfurnished,5,13,Yes,1.69,5344,2025-08-13,Agent
+A0031,Pune,Wakad,1,518,3840000,10500.0,23,Unfurnished,14,13,Yes,1.99,8342,2025-09-28,Owner
+A0243,Hyderabad,Uppal,2,1057,6690000,19500.0,2,Semi-furnished,17,33,No,0.75,2853,2025-07-11,Owner
+A0944,Mumbai,Powai,2,1108,30010000,81500.0,5,Semi-furnished,13,12,Yes,1.39,6963,2025-07-20,Builder
+A0210,Hyderabad,Kukatpally,2,1026,7740000,,14,Furnished,24,26,Yes,1.8,7291,2025-08-04,Agent
+A0595,Mumbai,Malad West,1,494,8200000,24500.0,14,Furnished,30,28,Yes,2.16,2299,2025-07-20,Agent
+A0436,Ahmedabad,Maninagar,3,1463,7070000,23500.0,22,Furnished,8,30,Yes,0.8,8329,2025-07-12,Agent
+A0842,Pune,Kharadi,3,1226,7260000,21000.0,16,Semi-furnished,27,26,Yes,1.09,7314,2025-07-11,Owner
+A1193,Bengaluru,HSR Layout,1,504,6030000,16000.0,12,Semi-furnished,22,7,Yes,0.86,5531,2025-09-03,Agent
+A1160,Kolkata,Salt Lake,4,1891,14490000,51500.0,12,Furnished,24,25,Yes,2.58,7614,2025-09-11,Agent
+A0552,Kolkata,Salt Lake,4,2077,17800000,59000.0,5,Semi-furnished,24,13,Yes,0.52,5379,2025-09-26,Agent
+A0545,Bengaluru,Electronic City,3,1098,8750000,22000.0,9,Semi-furnished,7,18,Yes,0.76,2053,2025-09-29,Agent
+A1019,Ahmedabad,Chandkheda,3,1486,9400000,29000.0,9,Semi-furnished,5,19,Yes,3.76,3107,2025-07-17,Owner
+A0404,Delhi NCR,Dwarka,3,1296,16190000,41000.0,10,Unfurnished,0,5,No,2.25,7772,2025-07-17,Owner
+D0009,Chennai,OMR,1,642,7580000,22000.0,25,Furnished,2,11,Yes,1.99,2695,2025-08-10,Owner
+A0363,Hyderabad,Kukatpally,3,1258,8880000,28000.0,24,Unfurnished,17,26,Yes,1.08,6686,2025-07-16,Agent
+A0272,Mumbai,Andheri West,2,1111,25210000,64500.0,10,Semi-furnished,6,16,Yes,2.81,7912,2025-09-22,Agent
+A0467,Delhi NCR,Rohini,2,993,10340000,22000.0,8,Semi-furnished,29,19,Yes,3.49,8339,2025-07-23,Agent
+A1134,Chennai,Velachery,3,1397,8060000,24000.0,18,Semi-furnished,21,20,No,2.28,9033,2025-07-20,Agent
+A0841,Mumbai,Andheri West,2,1154,33650000,96000.0,10,Semi-furnished,19,7,No,6.76,3925,2025-07-03,Agent
+A0278,Kolkata,Salt Lake,4,2248,18460000,65500.0,5,Furnished,23,8,No,1.59,9329,2025-07-16,Owner
+A1132,Delhi NCR,Dwarka,2,867,9240000,23500.0,17,Unfurnished,29,18,Yes,3.29,3117,2025-07-15,Agent
+D0022,Bengaluru,Whitefield,4,2058,32010000,88000.0,0,Semi-furnished,28,34,Yes,2.55,5171,2025-07-08,Builder
+A0681,Mumbai,Andheri West,4,2238,54640000,144500.0,2,Unfurnished,29,11,Yes,1.15,5948,2025-08-22,Agent
+A0756,Pune,Wakad,2,1093,7230000,22500.0,21,Semi-furnished,19,33,Yes,1.14,6622,2025-07-02,Agent
+A0443,Chennai,Velachery,2,1043,6350000,17000.0,19,Furnished,26,10,Yes,3.51,8781,2025-09-12,Owner
+A0300,Mumbai,Malad West,3,1560,28130000,,6,Unfurnished,5,10,Yes,2.5,6261,2025-08-09,Owner
+A0376,Mumbai,Malad West,2,801,12890000,,6,Semi-furnished,30,14,No,1.64,5074,2025-09-22,Owner
+A0722,Hyderabad,Kukatpally,2,759,6410000,19500.0,6,Furnished,7,20,Yes,3.35,2297,2025-08-01,Agent
+A0871,Kolkata,Salt Lake,3,1207,9120000,29000.0,4,Semi-furnished,27,14,Yes,3.83,8168,2025-07-31,Agent
+A0664,Bengaluru,HSR Layout,4,2146,23350000,64500.0,6,Furnished,9,17,Yes,1.96,5706,2025-08-24,Agent
+A0473,Bengaluru,Whitefield,2,1055,11350000,33000.0,21,Furnished,4,18,No,4.73,6416,2025-08-09,Agent
+A0846,Ahmedabad,Maninagar,3,1361,8310000,22500.0,21,Furnished,0,16,Yes,3.25,7037,2025-07-10,Agent
+A0564,Bengaluru,Electronic City,2,1036,8530000,31500.0,13,Unfurnished,7,12,Yes,1.45,8743,2025-08-11,Agent
+A1153,Ahmedabad,Chandkheda,1,596,2790000,10500.0,13,Furnished,16,15,No,0.97,7873,2025-09-30,Agent
+A0389,Mumbai,Malad West,2,1077,16610000,39500.0,12,Furnished,3,11,Yes,2.7,9150,2025-09-11,Agent
+A0023,,Electronic City,3,1469,9480000,26000.0,8,Unfurnished,11,27,No,2.51,5928,2025-08-28,Owner
+A0953,Mumbai,Powai,1,760,17760000,40500.0,18,Furnished,26,27,Yes,6.57,6741,2025-07-30,Builder
+A1244,Pune,Kharadi,4,1888,14900000,39500.0,10,Semi-furnished,0,26,No,1.35,2932,2025-08-10,Agent
+A0424,Bengaluru,Electronic City,2,1020,7820000,25500.0,11,Unfurnished,16,15,No,0.32,9283,2025-07-01,Agent
+A1142,Bengaluru,HSR Layout,3,1437,13500000,35500.0,15,Semi-furnished,1,8,No,1.17,5777,2025-07-18,Agent
+A0805,Hyderabad,Kukatpally,2,891,7610000,19000.0,10,Furnished,11,8,Yes,3.1,5633,2025-08-10,Owner
+A0999,Delhi NCR,Noida Sector 62,3,1518,15170000,38500.0,19,Semi-furnished,8,16,Yes,3.41,8837,2025-09-04,Agent
+D0025,Delhi NCR,Noida Sector 62,2,853,10370000,,1,Furnished,13,15,Yes,1.53,3192,2025-07-02,Owner
+A0143,Mumbai,Powai,2,1083,32550000,77500.0,16,Furnished,2,10,Yes,2.97,7141,2025-08-21,Owner
+A0051,Chennai,OMR,2,1019,12990000,36000.0,21,Semi-furnished,18,26,Yes,1.33,7634,2025-07-19,Agent
+A1105,Pune,Kharadi,2,1213,9280000,26500.0,21,Semi-furnished,10,31,Yes,2.87,1947,2025-08-16,Agent
+A1048,Chennai,Anna Nagar,2,1098,12620000,33000.0,4,Semi-furnished,10,22,Yes,1.62,6694,2025-08-28,Owner
+A0082,Ahmedabad,Bopal,2,930,5900000,16000.0,18,Unfurnished,26,8,No,2.87,3943,2025-07-03,Owner
+A0483,Delhi NCR,Gurugram Sector 56,2,75000,6570000,17000.0,19,Semi-furnished,20,24,Yes,1.22,8796,2025-07-29,Agent
+A0322,Ahmedabad,Chandkheda,2,798,5170000,17500.0,2,Semi-furnished,3,4,Yes,1.05,3272,2025-09-22,Builder
+A1080,Pune,Hinjewadi,1,515,3700000,11500.0,3,Unfurnished,24,26,Yes,1.63,4912,2025-09-09,Agent
+A0779,Chennai,Velachery,2,931,6930000,24500.0,25,Semi-furnished,3,14,Yes,2.27,7799,2025-09-24,Builder
+A1213,Chennai,OMR,2,1034,12340000,37000.0,15,Semi-furnished,17,6,No,1.33,4868,2025-07-23,Agent
+A0067,Ahmedabad,Maninagar,3,1326,8170000,29500.0,12,Semi-furnished,19,31,Yes,1.21,6493,2025-09-09,Agent
+A1123,Kolkata,Salt Lake,2,982,7010000,24500.0,17,Semi-furnished,28,14,Yes,3.9,8649,2025-07-16,Builder
+A0725,Hyderabad,Kondapur,3,1649,13120000,46500.0,8,Semi-furnished,27,5,Yes,3.74,5620,2025-09-30,Owner
+A0834,Kolkata,Rajarhat,2,950,5750000,17000.0,25,Furnished,25,35,Yes,3.68,2630,2025-08-23,Owner
+A0418,Delhi NCR,Gurugram Sector 56,3,1405,12010000,30000.0,16,Unfurnished,11,33,Yes,4.68,2382,2025-07-22,Agent
+A1124,Mumbai,Thane West,3,1469,32840000,90000.0,11,Semi-furnished,18,30,Yes,1.23,4842,2025-09-04,Agent
+A0065,Kolkata,Salt Lake,4,1966,14250000,47000.0,19,Semi-furnished,11,27,Yes,2.0,2876,2025-09-15,Agent
+A0140,Mumbai,Malad West,1,380,6780000,13500.0,11,Furnished,11,6,No,1.92,4382,2025-09-02,Agent
+A1018,Pune,Wakad,2,958,17541742,32000.0,11,Furnished,25,8,Yes,0.81,2634,2025-09-15,Agent
+A1222,Hyderabad,Kondapur,3,1371,12820000,31500.0,22,Semi-furnished,20,16,Yes,2.74,5860,2025-09-24,Agent
+A0492,,Whitefield,1,670,8500000,23000.0,19,Furnished,18,34,Yes,4.7,6654,2025-09-03,Agent
+A0793,Delhi NCR,Noida Sector 62,4,1962,15700000,36500.0,16,Semi-furnished,14,21,No,0.69,8243,2025-08-10,Owner
+A0896,Kolkata,Salt Lake,3,1459,10550000,37500.0,3,Semi-furnished,28,31,Yes,3.18,2149,2025-08-18,Agent
+A0066,Delhi NCR,Rohini,3,1473,18970000,44000.0,17,Semi-furnished,15,14,Yes,0.51,7828,2025-07-18,Owner
+A1070,Delhi NCR,Noida Sector 62,2,1103,13600000,37000.0,3,Unfurnished,22,30,Yes,1.04,2694,2025-09-07,Owner
+A1042,Bengaluru,HSR Layout,2,1081,10580000,26500.0,23,Semi-furnished,14,27,No,1.89,2045,2025-09-04,Agent
+A1065,Ahmedabad,SG Highway,1,570,3730000,12000.0,3,Furnished,25,9,Yes,3.15,3004,2025-08-12,Agent
+A0297,Chennai,Porur,2,1173,12810000,43000.0,16,Furnished,12,34,No,0.43,5051,2025-07-20,Owner
+A0592,Mumbai,Powai,1,578,14420000,34000.0,14,Semi-furnished,19,29,Yes,2.5,4643,2025-07-22,Owner
+A0420,Pune,Wakad,4,1872,14620000,43500.0,10,Semi-furnished,15,9,Yes,6.38,3016,2025-08-03,Owner
+A0439,Chennai,OMR,3,1448,17770000,48000.0,12,Semi-furnished,8,31,Yes,1.5,3081,2025-08-23,Owner
+A0262,Pune,Wakad,1,655,4500000,12500.0,15,Semi-furnished,25,17,No,4.11,4653,2025-07-09,Agent
+A0786,Bengaluru,Hebbal,3,1708,18350000,55000.0,11,Furnished,22,11,Yes,2.71,3151,2025-09-24,Agent
+A0282,Hyderabad,Gachibowli,2,1114,9960000,29000.0,21,Furnished,8,11,Yes,1.33,3099,2025-08-26,Builder
+A0627,Kolkata,Rajarhat,3,1649,9840000,28000.0,18,Semi-furnished,12,24,No,3.0,4741,2025-07-11,Agent
+A0717,Ahmedabad,SG Highway,4,1856,12430000,37000.0,3,Semi-furnished,16,18,Yes,0.86,5648,2025-07-20,Agent
+A1022,Delhi NCR,Gurugram Sector 56,2,910,9490000,28500.0,4,Semi-furnished,16,17,No,3.0,3283,2025-07-24,Owner
+A0189,Delhi NCR,Dwarka,2,1087,14510000,37500.0,19,Furnished,27,30,Yes,1.17,9394,2025-07-18,Builder
+A1012,Mumbai,Thane West,2,947,25240000,73000.0,8,Furnished,11,24,Yes,1.18,2079,2025-09-13,Agent
+A0252,Mumbai,Malad West,2,1155,18230000,45500.0,21,Semi-furnished,0,5,Yes,3.45,3565,2025-07-11,Owner
+A1084,Ahmedabad,SG Highway,1,538,4540000,17000.0,3,Semi-furnished,22,17,No,8.78,5841,2025-08-09,Agent
+A0741,Mumbai,Malad West,3,1557,24680000,60000.0,9,Semi-furnished,24,32,Yes,4.92,3691,2025-07-30,Builder
+A1003,Kolkata,New Town,2,1070,10590000,27500.0,8,Semi-furnished,23,6,Yes,1.97,7049,2025-09-21,Owner
+A0515,Hyderabad,Kukatpally,1,529,4700000,11500.0,3,Semi-furnished,18,19,Yes,8.25,5210,2025-08-12,Agent
+A0674,,Whitefield,2,900,10270000,30000.0,16,Semi-furnished,8,22,Yes,2.63,7756,2025-08-22,Agent
+A0488,Bengaluru,Electronic City,1,538,3700000,11000.0,23,Furnished,19,15,Yes,4.87,4325,2025-09-14,Agent
+A0274,Delhi NCR,Gurugram Sector 56,3,1417,13340000,36500.0,3,Semi-furnished,4,4,Yes,4.21,2091,2025-09-30,Agent
+A1054,Mumbai,Powai,3,1577,43490000,111000.0,19,Semi-furnished,16,20,No,3.53,9104,2025-08-27,Builder
+A1146,Ahmedabad,Chandkheda,4,2062,15410000,54000.0,9,Semi-furnished,30,9,Yes,2.8,3693,2025-07-19,Builder
+A0449,Hyderabad,Uppal,3,1481,8840000,31500.0,7,Unfurnished,30,16,Yes,1.99,4612,2025-08-23,Owner
+A0412,Hyderabad,Kukatpally,2,855,6270000,18500.0,23,Furnished,17,5,Yes,1.53,4538,2025-08-26,Agent
+A0964,Bengaluru,Whitefield,3,1471,15580000,49500.0,24,Semi-furnished,27,6,No,2.42,3919,2025-08-16,Agent
+A0813,Pune,Wakad,2,870,7970000,24000.0,0,Unfurnished,20,30,Yes,1.98,9287,2025-07-04,Owner
+A1216,Kolkata,Salt Lake,2,1107,5790000,17500.0,13,Semi-furnished,26,16,No,3.3,3696,2025-08-14,Agent
+A1051,Bengaluru,Whitefield,2,699,10310000,28000.0,18,Unfurnished,18,22,No,3.47,5099,2025-08-01,Agent
+A0150,Pune,Baner,2,1112,11500000,37500.0,19,Unfurnished,23,17,Yes,2.62,5419,2025-09-21,Owner
+A0661,Mumbai,Thane West,1,439,8740000,23500.0,2,Semi-furnished,29,16,Yes,5.97,1839,2025-07-30,Agent
+A0219,Pune,Wakad,2,878,6190000,19000.0,15,Semi-furnished,20,11,No,2.21,5944,2025-07-31,Agent
+A0240,Ahmedabad,Bopal,2,998,5680000,20500.0,24,Semi-furnished,27,12,Yes,1.79,8988,2025-08-09,Owner
+A0814,Ahmedabad,Maninagar,2,1138,7150000,23500.0,25,Semi-furnished,2,6,No,1.24,5234,2025-08-30,Owner
+A0193,Kolkata,Salt Lake,2,1047,8440000,25500.0,1,Semi-furnished,24,30,Yes,3.79,6136,2025-07-30,Agent
+A0192,Delhi NCR,Dwarka,2,1168,20510000,62500.0,10,Semi-furnished,10,22,Yes,0.79,4407,2025-07-25,Owner
+A0665,Chennai,Velachery,4,1936,14680000,41000.0,6,Semi-furnished,27,21,Yes,0.09,2653,2025-07-07,Builder
+A0680,Chennai,OMR,2,960,7460000,23000.0,17,Unfurnished,28,9,Yes,1.88,2136,2025-07-22,Agent
+A1023,Mumbai,Malad West,2,981,18150000,46000.0,12,Semi-furnished,12,35,Yes,2.66,4425,2025-09-23,Agent
+A0645,Bengaluru,Whitefield,2,1201,10480000,31500.0,25,Semi-furnished,13,24,Yes,3.98,3824,2025-07-28,Agent
+A0799,Chennai,Anna Nagar,3,1195,9980000,27500.0,2,Semi-furnished,21,20,No,1.68,6499,2025-07-05,Agent
+A1144,Delhi NCR,Rohini,3,1532,19500000,47000.0,20,Furnished,0,20,Yes,2.39,8225,2025-07-30,Owner
+A0017,Mumbai,Powai,2,1044,22470000,61000.0,6,Furnished,24,8,Yes,6.82,2667,2025-07-12,Owner
+A0802,Hyderabad,Gachibowli,2,994,9960000,28000.0,20,Furnished,24,27,Yes,2.03,4512,2025-08-30,Agent
+A0583,Mumbai,Malad West,2,901,15170000,34000.0,3,Semi-furnished,17,32,Yes,3.3,2173,2025-07-06,Agent
+A0798,Delhi NCR,Gurugram Sector 56,4,2232,49893796,66500.0,0,Furnished,16,16,Yes,1.28,9091,2025-09-14,Owner
+A0628,Delhi NCR,Noida Sector 62,2,859,9210000,,21,Semi-furnished,18,26,Yes,3.23,9142,2025-07-22,Owner
+A1182,Chennai,Anna Nagar,3,1567,16520000,54000.0,21,Furnished,6,29,Yes,1.42,7852,2025-08-15,Owner
+A0324,Ahmedabad,Chandkheda,1,531,2550000,9500.0,7,Semi-furnished,29,17,Yes,2.38,2298,2025-07-02,Agent
+A1173,Delhi NCR,Gurugram Sector 56,4,1676,14230000,39500.0,7,Semi-furnished,27,17,Yes,5.22,4666,2025-07-15,Agent
+A0632,Hyderabad,Kukatpally,3,1555,13270000,43000.0,13,Unfurnished,1,25,Yes,2.89,2993,2025-09-29,Builder
+A1071,Kolkata,Behala,3,1481,10230000,33000.0,8,Unfurnished,27,28,Yes,2.78,2072,2025-07-10,Agent
+A1234,Kolkata,Salt Lake,4,2144,13700000,48500.0,25,Furnished,30,6,Yes,0.85,5152,2025-08-29,Agent
+A0438,Pune,Kharadi,3,1657,10490000,29500.0,17,Furnished,23,22,Yes,0.73,9081,2025-09-07,Agent
+A0948,Mumbai,Andheri West,2,807,17280000,36500.0,0,Furnished,7,26,Yes,5.02,3096,2025-09-24,Agent
+A0949,Chennai,Porur,2,923,6460000,20000.0,24,Unfurnished,27,16,Yes,2.3,3560,2025-08-26,Owner
+A0342,Kolkata,Salt Lake,3,1380,11020000,40000.0,3,Furnished,24,6,Yes,2.79,8420,2025-09-12,Agent
+A0003,Mumbai,Thane West,2,909,17420000,39500.0,21,Furnished,19,35,Yes,2.27,7128,2025-09-05,Owner
+A0230,Ahmedabad,Maninagar,1,653,4330000,16000.0,14,Semi-furnished,12,28,Yes,2.08,2857,2025-09-14,Agent
+A0734,Bengaluru,Whitefield,3,1309,17110000,54000.0,8,Semi-furnished,18,11,No,11.28,4213,2025-07-22,Owner
+A1229,Chennai,OMR,2,948,10150000,26500.0,5,Semi-furnished,19,29,No,4.16,5685,2025-07-02,Agent
+A0077,Chennai,Anna Nagar,1,556,5870000,17000.0,18,Semi-furnished,11,11,Yes,2.13,9192,2025-09-06,Agent
+D0006,Delhi NCR,Gurugram Sector 56,2,1124,10870000,,6,Furnished,10,35,Yes,3.71,7639,2025-08-12,Builder
+A0372,,Wakad,2,931,6840000,17000.0,14,Furnished,24,14,Yes,1.37,2035,2025-09-22,Agent
+A0181,Delhi NCR,Noida Sector 62,3,1545,18470000,46000.0,1,Furnished,2,28,No,1.88,2496,2025-07-12,Agent
+A0982,Bengaluru,Whitefield,3,1322,16070000,46000.0,3,Semi-furnished,15,31,Yes,2.91,7393,2025-07-26,Owner
+A0578,Pune,Baner,2,976,20923053,27500.0,6,Unfurnished,0,26,Yes,1.83,2936,2025-09-03,Agent
+A0832,Bengaluru,HSR Layout,1,856,7660000,20500.0,19,Furnished,17,4,Yes,1.12,1887,2025-07-25,Agent
+A0859,Bengaluru,HSR Layout,1,809,8550000,19500.0,17,Furnished,17,9,Yes,5.74,4491,2025-07-25,Agent
+A1092,Chennai,Anna Nagar,2,1102,11210000,29500.0,22,Semi-furnished,10,8,Yes,2.15,2447,2025-09-19,Owner
+A1083,Delhi NCR,Noida Sector 62,4,1930,24440000,57500.0,19,Semi-furnished,25,33,Yes,8.1,6955,2025-07-14,Agent
+A0735,Delhi NCR,Dwarka,2,847,11200000,27500.0,2,Unfurnished,17,15,Yes,1.39,9101,2025-08-08,Builder
+A0590,Mumbai,Thane West,2,1017,20690000,52000.0,4,Furnished,16,18,Yes,0.06,8839,2025-09-15,Agent
+A0876,Delhi NCR,Noida Sector 62,4,2102,20740000,56500.0,10,Semi-furnished,22,30,Yes,1.46,4064,2025-07-25,Owner
+A0926,Delhi NCR,Dwarka,3,1449,20660000,54500.0,13,Semi-furnished,27,9,No,1.37,4050,2025-09-25,Owner
+A0312,Pune,Wakad,2,763,6330000,21500.0,25,Furnished,30,7,Yes,0.56,6786,2025-09-04,Builder
+A1013,Chennai,Anna Nagar,2,814,8510000,23500.0,18,Semi-furnished,19,12,No,1.25,8322,2025-09-23,Agent
+D0003,Chennai,OMR,2,960,7460000,23000.0,17,Unfurnished,28,9,Yes,1.88,2136,2025-07-22,Agent
+A0038,Hyderabad,Uppal,2,1123,14163730,23000.0,0,Semi-furnished,11,17,Yes,0.46,4444,2025-07-27,Owner
+A0354,Pune,Wakad,2,861,7260000,18000.0,4,Unfurnished,10,34,Yes,7.63,3996,2025-07-07,Agent
+A1169,Mumbai,Malad West,2,986,14580000,41000.0,1,Semi-furnished,26,32,Yes,1.5,4065,2025-08-08,Owner
+A0237,Ahmedabad,Bopal,2,914,8250000,27500.0,3,Semi-furnished,3,10,Yes,3.16,1879,2025-07-11,Agent
+A1059,Ahmedabad,SG Highway,3,1367,14710000,43000.0,22,Semi-furnished,13,23,Yes,1.38,5730,2025-07-14,Agent
+A1047,Mumbai,Malad West,2,928,17910000,43000.0,4,Furnished,9,22,No,3.4,4632,2025-07-07,Owner
+A0500,Chennai,Porur,3,1352,9110000,24000.0,16,Unfurnished,28,4,No,2.98,3421,2025-08-28,Owner
+A0554,Delhi NCR,Gurugram Sector 56,3,1548,17280000,41000.0,12,Semi-furnished,9,6,Yes,2.21,8850,2025-08-22,Agent
+A0056,Chennai,Velachery,2,976,7770000,19000.0,8,Semi-furnished,24,19,Yes,1.1,5913,2025-08-26,Agent
+A0303,Kolkata,Salt Lake,3,1289,7900000,27000.0,18,Semi-furnished,15,22,Yes,1.22,3696,2025-07-25,Agent
+A0287,Bengaluru,Hebbal,2,1009,9430000,25500.0,2,Semi-furnished,24,30,No,0.2,6253,2025-09-08,Agent
+A1099,Kolkata,New Town,2,967,7450000,26000.0,14,Semi-furnished,10,12,Yes,4.74,8212,2025-08-29,Agent
+A0220,Kolkata,Behala,3,1678,8120000,26000.0,12,Semi-furnished,16,30,No,0.77,2675,2025-08-23,Owner
+A0723,Kolkata,Salt Lake,2,1017,9680000,31500.0,4,Semi-furnished,18,26,Yes,1.45,8617,2025-09-03,Builder
+A0388,Mumbai,Powai,3,1507,42730000,94000.0,18,Furnished,27,25,Yes,7.52,3121,2025-08-02,Agent
+A0884,Delhi NCR,Dwarka,2,962,12770000,37500.0,20,Furnished,8,19,Yes,1.84,9049,2025-07-11,Owner
+A0391,Ahmedabad,Chandkheda,4,1719,8560000,26500.0,24,Furnished,17,10,No,2.81,8411,2025-07-13,Owner
+A0353,Kolkata,Rajarhat,2,894,7150000,23500.0,0,Semi-furnished,12,16,Yes,3.22,3967,2025-07-14,Owner
+A0194,Ahmedabad,Maninagar,3,1282,7260000,22500.0,3,Semi-furnished,6,29,Yes,3.38,8847,2025-09-15,Agent
+A0236,Bengaluru,Whitefield,2,782,9540000,25000.0,3,Semi-furnished,28,10,No,2.01,6728,2025-07-04,Owner
+A1079,Mumbai,Thane West,3,1456,32690000,79000.0,7,Furnished,25,15,Yes,2.46,3043,2025-09-03,Agent
+A0695,Chennai,OMR,3,1693,19180000,52500.0,0,Furnished,26,9,Yes,2.65,2869,2025-08-15,Owner
+A0481,Pune,Hinjewadi,3,1436,14100000,43000.0,17,Semi-furnished,22,12,Yes,3.82,3527,2025-07-15,Agent
+A0568,Mumbai,Andheri West,2,779,14900000,37000.0,18,Unfurnished,10,9,Yes,0.39,3950,2025-07-07,Owner
+A0117,Kolkata,Rajarhat,2,961,5960000,17000.0,1,Semi-furnished,22,11,No,2.25,7005,2025-08-25,Owner
+A1179,Chennai,Velachery,2,827,6240000,19000.0,12,Furnished,1,28,Yes,1.18,3869,2025-08-17,Agent
+A0654,Kolkata,New Town,1,635,4520000,14500.0,17,Unfurnished,3,34,No,1.55,2754,2025-08-05,Builder
+A1064,Ahmedabad,Maninagar,1,536,2920000,9000.0,24,Furnished,13,16,No,7.93,8989,2025-09-28,Owner
+A1180,Chennai,Anna Nagar,2,958,7390000,22000.0,10,Furnished,18,33,Yes,0.04,4142,2025-08-29,Owner
+A1102,Ahmedabad,SG Highway,2,1023,9270000,34000.0,0,Semi-furnished,1,4,Yes,2.04,7148,2025-09-02,Agent
+A0881,Mumbai,Malad West,4,2014,38660000,97500.0,18,Furnished,14,4,Yes,5.99,7375,2025-09-24,Agent
+A0121,Pune,Baner,2,975,8900000,,0,Unfurnished,4,8,Yes,0.98,7926,2025-08-17,Agent
+A0929,Delhi NCR,Dwarka,2,1130,15520000,38000.0,17,Semi-furnished,29,13,Yes,2.49,2809,2025-09-21,Agent
+A1089,Mumbai,Powai,2,1034,11800520,41000.0,16,Semi-furnished,5,25,Yes,0.91,7588,2025-07-21,Agent
+A0877,Pune,Kharadi,2,1113,5790000,19500.0,6,Furnished,15,27,No,0.69,4629,2025-07-10,Owner
+A0063,Mumbai,Malad West,1,380,6950000,15000.0,21,Unfurnished,10,19,Yes,1.34,6178,2025-09-16,Agent
+A0755,Hyderabad,Gachibowli,2,956,11340000,35000.0,4,Semi-furnished,4,27,No,1.14,7518,2025-09-10,Builder
+A0454,Delhi NCR,Dwarka,3,1230,17630000,38000.0,13,Furnished,7,4,Yes,1.62,7060,2025-08-26,Builder
+A0516,Chennai,Porur,3,1406,9220000,28000.0,5,Semi-furnished,18,31,Yes,1.2,4981,2025-09-28,Agent
+A0571,Chennai,OMR,4,1919,35230169,57500.0,22,Furnished,25,16,Yes,1.64,3663,2025-08-11,Agent
+A0224,Pune,Hinjewadi,3,1484,20670000,58000.0,10,Semi-furnished,7,7,Yes,1.75,4838,2025-08-27,Builder
+A0614,Pune,Kharadi,3,1419,8530000,24500.0,16,Semi-furnished,1,27,Yes,1.91,7009,2025-07-16,Agent
+A0222,Bengaluru,Hebbal,2,937,8090000,21500.0,10,Unfurnished,18,22,No,1.28,4338,2025-07-08,Agent
+A0762,Delhi NCR,Rohini,1,597,7590000,21500.0,23,Semi-furnished,12,20,Yes,2.06,6048,2025-07-02,Agent
+A0900,Hyderabad,Kondapur,3,1244,11400000,32500.0,23,Furnished,8,33,Yes,3.24,8565,2025-09-11,Owner
+A0466,Pune,Hinjewadi,2,1128,12980000,38500.0,6,Semi-furnished,14,28,Yes,5.07,6968,2025-08-30,Agent
+A0053,Hyderabad,Kondapur,2,918,7430000,23500.0,21,Furnished,6,15,No,1.72,7488,2025-08-27,Agent
+A1167,Mumbai,Andheri West,2,850,23920000,66000.0,17,Furnished,28,22,Yes,2.37,1996,2025-08-01,Agent
+A0486,Mumbai,Thane West,2,8,27150000,59000.0,21,Semi-furnished,18,33,Yes,1.88,3599,2025-08-17,Agent
+A1215,Chennai,Velachery,2,987,7140000,19500.0,25,Semi-furnished,23,26,Yes,7.79,2022,2025-09-27,Owner
+A0387,Pune,Baner,3,1421,17030000,53000.0,21,Furnished,22,26,Yes,0.44,5304,2025-08-29,Builder
+A0156,Delhi NCR,Rohini,2,1070,14490000,42500.0,9,Furnished,24,19,Yes,0.85,7989,2025-08-29,Builder
+A1034,Hyderabad,Kondapur,3,1537,14940000,50000.0,20,Furnished,28,13,No,2.11,2755,2025-07-29,Owner
+A0601,,Rajarhat,1,99999,3520000,13000.0,24,Semi-furnished,16,26,Yes,5.52,1931,2025-07-11,Agent
+A1163,Hyderabad,Kukatpally,2,980,7270000,21000.0,8,Unfurnished,9,13,Yes,2.3,8361,2025-09-04,Owner
+A0249,Pune,Wakad,1,662,6160000,20500.0,3,Semi-furnished,12,12,Yes,1.53,8548,2025-08-12,Agent
+A0442,Chennai,Porur,3,1516,11550000,34500.0,9,Semi-furnished,1,4,Yes,1.82,5317,2025-08-02,Owner
+A1157,Mumbai,Thane West,2,1105,22170000,58500.0,12,Furnished,30,7,Yes,3.06,7340,2025-09-01,Agent
+A1170,Delhi NCR,Dwarka,1,629,9980000,31000.0,0,Furnished,6,27,Yes,0.75,5101,2025-09-24,Owner
+A0543,Bengaluru,Hebbal,2,936,8220000,20000.0,8,Unfurnished,27,28,Yes,1.83,6362,2025-07-07,Agent
+A0702,Mumbai,Malad West,3,15,28070000,74000.0,7,Semi-furnished,26,6,Yes,2.08,3327,2025-07-02,Owner
+A0118,Delhi NCR,Rohini,2,1174,17550000,42000.0,12,Unfurnished,1,26,Yes,1.19,8774,2025-08-05,Agent
+A0820,Delhi NCR,Dwarka,3,1694,30680000,80500.0,2,Furnished,4,10,Yes,1.76,3399,2025-09-15,Owner
+A0629,Bengaluru,Electronic City,3,1416,10460000,33000.0,1,Semi-furnished,20,32,No,1.01,2513,2025-07-05,Owner
+A0807,Hyderabad,Kukatpally,3,1140,9610000,32000.0,11,Unfurnished,10,25,Yes,0.43,6116,2025-07-24,Owner
+A0207,Hyderabad,Kondapur,4,2170,17640000,55000.0,19,Unfurnished,29,16,Yes,1.27,9009,2025-09-03,Agent
+A0292,Ahmedabad,Maninagar,2,942,5300000,15000.0,20,Unfurnished,12,20,No,0.49,5023,2025-07-08,Agent
+A1112,Ahmedabad,Bopal,3,1302,9730000,33000.0,25,Furnished,5,21,Yes,6.83,7267,2025-09-17,Agent
+A0382,Ahmedabad,SG Highway,3,1509,9320000,28500.0,15,Unfurnished,17,24,Yes,3.24,3266,2025-07-07,Owner
+A0791,Bengaluru,Hebbal,3,1594,16460000,50500.0,6,Semi-furnished,10,13,Yes,5.01,7281,2025-08-30,Owner
+A0925,Delhi NCR,Gurugram Sector 56,1,483,4100000,,21,Furnished,10,6,Yes,3.18,7997,2025-09-27,Owner
+A0201,Pune,Wakad,3,1541,12100000,40500.0,10,Semi-furnished,27,33,Yes,2.11,5957,2025-09-09,Owner
+A0597,Delhi NCR,Gurugram Sector 56,2,830,7690000,19500.0,2,Unfurnished,15,22,Yes,1.61,4136,2025-07-21,Owner
+A1073,Kolkata,Rajarhat,2,1129,6960000,23500.0,20,Semi-furnished,19,9,No,1.44,5649,2025-09-15,Agent
+A1212,Bengaluru,Whitefield,1,734,7810000,21000.0,0,Unfurnished,6,18,No,4.34,7015,2025-07-13,Agent
+D0018,Mumbai,Andheri West,3,1565,36580000,114500.0,5,Unfurnished,24,5,Yes,1.55,5894,2025-08-25,Owner
+A0784,Delhi NCR,Dwarka,3,1276,13630000,38000.0,25,Semi-furnished,0,34,Yes,3.28,2441,2025-09-11,Agent
+A0770,Chennai,OMR,2,1194,27070681,48500.0,2,Furnished,0,8,Yes,2.83,4233,2025-07-21,Agent
+A1103,Mumbai,Thane West,2,898,21080000,46500.0,15,Semi-furnished,30,4,Yes,3.36,6220,2025-07-13,Owner
+A0506,Pune,Hinjewadi,2,778,9360000,24000.0,18,Unfurnished,30,23,Yes,0.6,2679,2025-07-27,Owner
+A0349,Kolkata,Behala,1,0,2650000,8500.0,11,Semi-furnished,18,24,Yes,4.31,2289,2025-07-16,Owner
+A1038,Delhi NCR,Noida Sector 62,4,2216,24670000,67000.0,10,Semi-furnished,26,21,Yes,2.43,9276,2025-09-30,Agent
+D0021,Pune,Wakad,2,1140,10200000,28000.0,9,Unfurnished,20,9,Yes,4.17,5815,2025-07-17,Owner
+A0341,Bengaluru,Whitefield,1,417,3620000,8500.0,20,Semi-furnished,14,15,No,2.37,6988,2025-09-24,Agent
+A0616,Hyderabad,Kondapur,1,549,4880000,12000.0,8,Furnished,25,18,Yes,2.52,3651,2025-07-02,Owner
+A0155,Ahmedabad,Chandkheda,2,1240,6870000,22000.0,11,Semi-furnished,15,7,No,2.9,7964,2025-09-16,Agent
+A1178,Hyderabad,Gachibowli,2,985,7080000,23000.0,15,Semi-furnished,8,28,Yes,0.83,3039,2025-08-19,Owner
+A0863,Kolkata,Behala,1,380,2140000,6000.0,8,Semi-furnished,27,25,Yes,0.44,3387,2025-08-11,Builder
+A0078,Hyderabad,Kukatpally,3,1378,9600000,31500.0,7,Semi-furnished,8,29,Yes,6.74,5606,2025-08-04,Agent
+A0288,Ahmedabad,SG Highway,2,1001,9830000,32500.0,12,Furnished,13,30,Yes,0.85,8610,2025-08-26,Owner
+A0323,Bengaluru,Hebbal,4,1892,12700000,38000.0,18,Unfurnished,9,23,Yes,4.32,7189,2025-07-14,Owner
+A1147,Bengaluru,HSR Layout,2,1104,11200000,30000.0,2,Unfurnished,8,13,Yes,3.78,4489,2025-09-23,Agent
+A1228,Bengaluru,Whitefield,2,1042,9710000,26500.0,25,Semi-furnished,13,32,No,5.15,5032,2025-08-24,Builder
+D0016,Mumbai,Powai,2,1134,29070000,90500.0,15,Furnished,30,21,Yes,7.3,3468,2025-09-08,Builder
+A1154,Mumbai,Powai,1,428,7860000,19500.0,16,Unfurnished,14,7,No,1.03,6474,2025-08-07,Owner
+A0083,Hyderabad,Uppal,1,655,4110000,15000.0,8,Semi-furnished,6,29,No,0.34,8044,2025-08-09,Owner
+A0899,Pune,Wakad,4,2250,16600000,47000.0,2,Unfurnished,5,10,Yes,0.23,3284,2025-09-13,Owner
+A0465,Mumbai,Andheri West,2,1051,25050000,60500.0,2,Furnished,16,4,No,2.97,6814,2025-09-09,Agent
+A0906,Ahmedabad,Maninagar,2,818,5750000,18500.0,9,Furnished,23,25,Yes,0.51,5120,2025-07-11,Agent
+A0856,Ahmedabad,Maninagar,3,1442,9580000,32500.0,15,Unfurnished,25,32,Yes,2.5,4698,2025-09-26,Agent
+A1247,Chennai,Velachery,2,887,5470000,14500.0,16,Semi-furnished,20,17,Yes,2.71,9269,2025-07-27,Agent
+A0875,Kolkata,Behala,1,687,3870000,11500.0,19,Semi-furnished,20,11,Yes,1.89,3701,2025-07-12,Agent
+A0334,Mumbai,Andheri West,3,1540,27920000,83500.0,18,Semi-furnished,21,4,No,2.77,8121,2025-07-04,Owner
+A0011,Mumbai,Powai,2,703,16240000,46000.0,2,Furnished,5,10,Yes,1.0,9349,2025-09-26,Builder
+A0739,Bengaluru,Electronic City,3,1181,8540000,19500.0,16,Semi-furnished,9,29,Yes,0.46,1914,2025-08-11,Owner
+A0471,Mumbai,Powai,2,1139,27370000,60500.0,20,Furnished,22,30,Yes,1.13,3773,2025-07-22,Owner
+A0033,Hyderabad,Uppal,2,930,6950000,22500.0,11,Semi-furnished,21,11,Yes,2.44,8229,2025-08-11,Owner
+A0887,Delhi NCR,Dwarka,2,1129,14020000,36500.0,8,Semi-furnished,16,21,Yes,1.16,3930,2025-08-14,Owner
+A0414,Mumbai,Thane West,4,2086,43230000,112500.0,1,Semi-furnished,10,5,No,3.02,3335,2025-08-18,Builder
+A0581,Mumbai,Powai,1,741,19980000,47000.0,25,Semi-furnished,23,16,No,2.17,7917,2025-09-05,Owner
+A0383,Mumbai,Thane West,2,1033,28945850,43000.0,10,Semi-furnished,2,13,No,0.74,3605,2025-09-14,Agent
+A0794,Mumbai,Powai,3,1458,50310000,136000.0,17,Furnished,24,7,Yes,1.45,2121,2025-08-17,Agent
+A0936,Pune,Hinjewadi,4,2278,26850000,98000.0,3,Semi-furnished,16,26,Yes,4.18,3832,2025-07-12,Agent
+A0861,Delhi NCR,Rohini,3,1422,16830000,48000.0,20,Semi-furnished,14,12,Yes,0.68,5558,2025-09-22,Agent
+A1208,Bengaluru,Hebbal,2,1026,8780000,29000.0,0,Furnished,25,27,Yes,1.88,5061,2025-07-13,Agent
+D0004,Kolkata,Salt Lake,2,890,6950000,21000.0,24,Unfurnished,27,16,Yes,5.16,9357,2025-09-26,Agent
+D0001,Chennai,Anna Nagar,1,841,8440000,25000.0,19,Semi-furnished,4,25,Yes,3.44,7449,2025-07-04,Owner
+A0379,Hyderabad,Uppal,1,540,4240000,12500.0,18,Semi-furnished,19,26,No,0.47,6788,2025-07-16,Agent
+A0090,Bengaluru,Electronic City,2,922,7030000,22000.0,5,Unfurnished,13,15,No,0.68,4013,2025-08-20,Agent
+A0898,Pune,Baner,2,1167,11630000,40500.0,4,Unfurnished,21,30,Yes,1.43,9261,2025-08-23,Agent
+A0602,Kolkata,Behala,2,969,6530000,23000.0,19,Furnished,7,10,No,1.17,5096,2025-07-22,Owner
+A0214,Kolkata,New Town,3,1512,15680000,45000.0,2,Semi-furnished,0,6,Yes,3.13,7653,2025-09-07,Owner
+A0333,Chennai,Porur,2,1060,5007939,29500.0,3,Unfurnished,6,29,Yes,0.79,5458,2025-07-09,Agent
+A0134,Kolkata,Salt Lake,3,1444,10910000,36500.0,19,Semi-furnished,17,30,Yes,7.48,8654,2025-07-25,Owner
+A0347,Bengaluru,HSR Layout,2,973,8120000,20500.0,25,Semi-furnished,4,23,Yes,2.87,8310,2025-09-25,Owner
+A0976,Kolkata,Behala,3,1491,6830000,24500.0,24,Unfurnished,4,4,Yes,4.96,5732,2025-08-12,Agent
+A0008,Chennai,Velachery,2,1064,8610000,24500.0,10,Semi-furnished,1,4,Yes,2.04,7988,2025-07-03,Owner
+A0954,Kolkata,Behala,3,1320,7350000,23500.0,4,Unfurnished,0,11,Yes,0.68,8773,2025-09-27,Owner
+A0321,Hyderabad,Kukatpally,2,1100,8240000,25000.0,10,Unfurnished,6,11,Yes,1.43,6307,2025-07-31,Owner
+A1115,Hyderabad,Gachibowli,3,1308,13490000,48500.0,15,Semi-furnished,12,10,Yes,0.73,5862,2025-07-24,Agent
+A0188,Pune,Kharadi,2,956,5560000,19000.0,19,Unfurnished,5,16,Yes,1.88,5281,2025-07-28,Owner
+A0635,Mumbai,Andheri West,2,1110,25130000,72000.0,23,Semi-furnished,13,18,Yes,3.85,2512,2025-09-23,Agent
+A0553,Delhi NCR,Dwarka,2,1092,15410000,41000.0,12,Furnished,5,5,Yes,4.18,2114,2025-08-17,Agent
+A0305,Bengaluru,HSR Layout,2,826,8650000,25000.0,15,Unfurnished,4,34,Yes,1.32,2010,2025-08-21,Agent
+A0032,Kolkata,Salt Lake,3,1369,12390000,38500.0,4,Semi-furnished,9,20,Yes,1.58,3112,2025-09-27,Agent
+A0946,Delhi NCR,Dwarka,1,579,6050000,15500.0,10,Furnished,30,9,Yes,2.51,8970,2025-09-18,Owner
+A0685,Ahmedabad,SG Highway,3,1515,8580000,27000.0,20,Unfurnished,22,8,Yes,2.38,2464,2025-08-18,Agent
+A0797,Bengaluru,HSR Layout,3,1669,22530000,61500.0,6,Furnished,21,5,No,1.0,6045,2025-08-25,Agent
+A1138,Bengaluru,Electronic City,2,802,5910000,16500.0,8,Semi-furnished,14,31,No,3.31,3266,2025-07-12,Owner
+A0241,Kolkata,Salt Lake,2,1012,5510000,15000.0,18,Semi-furnished,3,30,Yes,2.7,2121,2025-09-10,Agent
+A0068,Mumbai,Powai,4,1987,47340000,96000.0,2,Unfurnished,1,35,No,2.04,7887,2025-07-04,Agent
+A0175,Kolkata,New Town,2,1053,8020000,23000.0,18,Unfurnished,7,24,Yes,0.28,6441,2025-08-02,Builder
+A0767,Kolkata,Rajarhat,3,1496,11120000,,4,Furnished,18,21,Yes,1.45,7480,2025-08-04,Agent
+A1246,Bengaluru,Whitefield,3,1657,15730000,45500.0,17,Unfurnished,18,34,Yes,0.86,8015,2025-07-20,Agent
+A0246,Bengaluru,Electronic City,1,532,3280000,11000.0,24,Semi-furnished,25,17,No,1.18,8433,2025-08-12,Agent
+A0057,Chennai,OMR,2,1247,14590000,39500.0,8,Semi-furnished,12,8,No,1.55,2624,2025-09-01,Owner
+A0631,Hyderabad,Kondapur,2,992,6240000,21000.0,16,Unfurnished,5,16,Yes,0.76,3735,2025-09-13,Agent
+A0584,Mumbai,Thane West,2,983,18820000,45000.0,11,Semi-furnished,29,31,Yes,0.54,6509,2025-09-01,Owner
+A1095,Mumbai,Malad West,1,569,10480000,29500.0,1,Furnished,29,8,Yes,0.5,9336,2025-08-05,Agent
+A0146,Chennai,Anna Nagar,2,841,10210000,26500.0,2,Unfurnished,6,30,No,3.38,7317,2025-09-06,Owner
+A0091,Ahmedabad,Chandkheda,3,1518,7180000,22000.0,19,Semi-furnished,2,17,Yes,5.08,4761,2025-08-05,Builder
+A1188,Ahmedabad,Chandkheda,2,1006,5600000,17500.0,6,Semi-furnished,5,7,Yes,5.21,7871,2025-07-16,Owner
+A0393,Kolkata,Behala,2,1074,6410000,25500.0,19,Unfurnished,1,12,Yes,2.14,4953,2025-08-03,Agent
+A0979,Bengaluru,Electronic City,3,1303,13407705,24000.0,11,Semi-furnished,11,34,Yes,1.72,4606,2025-07-30,Agent
+A0683,Pune,Kharadi,3,1310,8300000,27500.0,16,Semi-furnished,17,27,Yes,1.82,3025,2025-08-19,Owner
+A0311,Hyderabad,Uppal,2,1134,7140000,21500.0,15,Furnished,10,24,Yes,4.67,4552,2025-09-03,Agent
+A0360,Ahmedabad,Chandkheda,4,2080,14460000,49500.0,16,Furnished,13,16,No,1.49,8238,2025-08-19,Agent
+A0094,Ahmedabad,Bopal,2,20,7300000,22500.0,3,Unfurnished,19,19,Yes,1.89,7930,2025-09-30,Owner
+A1082,Bengaluru,HSR Layout,4,1998,22250000,72000.0,4,Furnished,8,6,Yes,2.24,7699,2025-07-07,Agent
+A1068,Kolkata,Rajarhat,1,473,3150000,9000.0,9,Unfurnished,2,8,Yes,3.73,4523,2025-09-17,Builder
+A1094,Mumbai,Malad West,1,560,10050000,24500.0,19,Furnished,20,15,Yes,0.66,3153,2025-07-26,Agent
+A0377,Ahmedabad,Maninagar,1,656,3950000,13000.0,10,Semi-furnished,2,23,Yes,1.89,3164,2025-09-06,Builder
+A0244,Delhi NCR,Gurugram Sector 56,3,1536,12630000,,12,Furnished,8,32,Yes,0.54,6706,2025-08-09,Builder
+A1150,Mumbai,Thane West,3,1483,28790000,73000.0,21,Semi-furnished,13,27,Yes,0.62,2792,2025-07-27,Builder
+A0088,Bengaluru,Hebbal,2,1001,6690000,19000.0,16,Furnished,18,18,Yes,2.55,7655,2025-08-17,Owner
+A0215,Pune,Wakad,2,890,9240000,29000.0,2,Furnished,25,23,No,3.34,5187,2025-08-05,Builder
+A0445,Bengaluru,Hebbal,3,1345,13130000,44000.0,12,Semi-furnished,7,28,Yes,0.33,4676,2025-07-21,Agent
+A0857,Chennai,Porur,3,1438,11680000,35500.0,13,Semi-furnished,29,35,Yes,1.2,2925,2025-08-27,Agent
+A0174,Mumbai,Powai,3,1328,27310000,71500.0,18,Semi-furnished,1,9,No,1.42,9304,2025-07-26,Owner
+A0854,Ahmedabad,Maninagar,2,1005,5810000,15500.0,7,Unfurnished,7,7,Yes,1.3,6814,2025-09-14,Owner
+A1233,Hyderabad,Gachibowli,1,571,7180000,26500.0,1,Semi-furnished,20,26,No,2.25,6496,2025-07-13,Agent
+A0426,Chennai,OMR,2,873,9080000,26000.0,6,Semi-furnished,30,12,No,1.52,4549,2025-08-23,Owner
+A1111,Bengaluru,HSR Layout,2,1201,12180000,36000.0,10,Semi-furnished,18,16,Yes,1.72,9297,2025-09-29,Builder
+A0119,Bengaluru,HSR Layout,2,1008,10820000,,13,Semi-furnished,2,31,Yes,2.21,2610,2025-07-31,Owner
+A0120,Pune,Kharadi,4,2004,14430000,,19,Unfurnished,12,15,Yes,1.36,9333,2025-08-28,Builder
+A1032,Pune,Baner,3,1468,15180000,45500.0,15,Furnished,20,17,Yes,2.0,9495,2025-09-27,Agent
+A0991,Chennai,Velachery,1,640,3700000,12000.0,23,Unfurnished,3,22,Yes,2.6,3269,2025-09-24,Builder
+A0001,Ahmedabad,Maninagar,3,1384,9940000,31000.0,21,Furnished,6,7,Yes,1.43,5403,2025-08-01,Owner
+A0395,Pune,Baner,3,1434,15370000,42500.0,9,Semi-furnished,6,22,Yes,4.33,2837,2025-09-27,Agent
+A0402,Delhi NCR,Dwarka,2,838,10240000,21500.0,17,Unfurnished,29,6,No,5.12,5843,2025-08-17,Builder
+A0405,Pune,Wakad,1,637,5630000,16500.0,11,Semi-furnished,10,34,Yes,1.66,4957,2025-09-17,Agent
+A0952,Pune,Kharadi,2,974,16088402,20500.0,22,Furnished,19,33,Yes,1.05,2682,2025-07-13,Builder
+A0968,Bengaluru,Hebbal,1,656,4210000,15000.0,18,Semi-furnished,6,8,Yes,4.41,6094,2025-08-07,Agent
+A0163,Ahmedabad,Bopal,3,1410,13240000,,6,Furnished,24,9,No,1.53,4213,2025-07-28,Agent
+A0833,Bengaluru,Electronic City,3,1362,10570000,29500.0,23,Semi-furnished,5,23,Yes,1.18,8811,2025-09-08,Agent
+A0115,Mumbai,Andheri West,4,1888,18918170,99500.0,10,Unfurnished,7,28,Yes,0.6,5094,2025-08-10,Owner
+A0671,Pune,Baner,2,900,11560000,34500.0,4,Unfurnished,9,6,No,1.51,4534,2025-09-15,Agent
+A0151,Mumbai,Thane West,3,1353,26310000,80500.0,6,Semi-furnished,29,30,No,1.92,5862,2025-08-23,Agent
+A0908,Chennai,Anna Nagar,3,1343,12100000,35500.0,4,Furnished,12,5,Yes,4.91,3561,2025-09-01,Owner
+A0961,Pune,Baner,2,905,10640000,26500.0,11,Unfurnished,7,9,Yes,1.53,2016,2025-08-31,Agent
+A0562,Chennai,Velachery,3,1427,8420000,26000.0,7,Semi-furnished,6,34,Yes,4.73,2937,2025-07-03,Builder
+A0369,Chennai,OMR,2,770,7030000,19000.0,23,Furnished,27,8,No,3.12,6191,2025-08-30,Agent
+A0544,Bengaluru,HSR Layout,2,1013,9570000,27000.0,13,Semi-furnished,12,18,No,3.27,5184,2025-08-16,Owner
+A0890,Delhi NCR,Noida Sector 62,3,1230,11380000,29500.0,11,Semi-furnished,12,11,Yes,1.56,6510,2025-09-04,Agent
+A0478,Delhi NCR,Dwarka,2,1100,11830000,35000.0,12,Semi-furnished,2,33,No,2.3,2985,2025-08-16,Owner
+A1203,Bengaluru,Whitefield,1,622,7390000,17500.0,20,Semi-furnished,20,16,Yes,1.83,3653,2025-09-02,Agent
+A0533,Ahmedabad,SG Highway,4,2225,19710000,62500.0,12,Semi-furnished,29,22,Yes,6.01,5558,2025-08-20,Builder
+A0626,Hyderabad,Kondapur,2,999,7650000,25500.0,25,Semi-furnished,22,31,No,7.78,4835,2025-09-08,Agent
+A0693,Pune,Wakad,3,1394,11290000,34000.0,10,Furnished,2,20,Yes,1.93,2130,2025-07-10,Agent
+A0513,Pune,Hinjewadi,3,1211,12800000,44000.0,12,Semi-furnished,0,21,Yes,0.98,5545,2025-09-16,Owner
+A1127,Delhi NCR,Dwarka,2,1024,15430000,44500.0,12,Semi-furnished,10,32,No,5.86,3440,2025-07-11,Builder
+A0862,Delhi NCR,Noida Sector 62,1,625,9190000,27000.0,3,Furnished,1,8,No,0.98,7546,2025-07-06,Agent
+A0073,Delhi NCR,Gurugram Sector 56,3,1506,17290000,,16,Unfurnished,5,35,Yes,2.39,4899,2025-08-02,Owner
+A0914,Kolkata,Behala,3,1340,7780000,26500.0,1,Semi-furnished,26,24,Yes,6.54,4986,2025-07-09,Agent
+A0808,Delhi NCR,Dwarka,1,380,5510000,14500.0,15,Furnished,25,18,No,2.07,3093,2025-07-08,Agent
+A0259,Delhi NCR,Gurugram Sector 56,2,791,9900000,24000.0,15,Semi-furnished,26,21,Yes,2.18,8197,2025-09-05,Owner
+A0625,Mumbai,Thane West,1,487,8890000,20500.0,17,Furnished,0,35,No,0.35,7343,2025-09-12,Agent
+A0827,Pune,Kharadi,4,1880,17040000,51000.0,13,Furnished,19,14,Yes,1.71,7468,2025-09-26,Agent
+A0235,Ahmedabad,Bopal,2,951,6450000,23000.0,20,Semi-furnished,16,9,No,0.94,8460,2025-08-17,Agent
+A0136,Mumbai,Powai,2,1133,25740000,69500.0,21,Semi-furnished,5,19,Yes,0.8,2765,2025-08-11,Agent
+A0617,Bengaluru,HSR Layout,1,861,11060000,31500.0,0,Furnished,19,31,Yes,0.75,7186,2025-07-06,Agent
+A0517,Mumbai,Thane West,2,938,15540000,41500.0,14,Semi-furnished,17,21,Yes,1.45,6562,2025-08-10,Agent
+A1218,Ahmedabad,Bopal,4,2033,14680000,43500.0,14,Furnished,23,35,Yes,3.99,9365,2025-07-28,Builder
+A0837,Mumbai,Andheri West,4,2033,43140000,99500.0,9,Furnished,30,21,Yes,2.02,8661,2025-09-20,Builder
+A0843,Chennai,Porur,3,1368,13040000,31500.0,12,Unfurnished,10,8,No,0.28,3868,2025-08-05,Owner
+A0803,Ahmedabad,SG Highway,4,2184,16170000,53000.0,22,Furnished,0,7,No,4.68,9460,2025-09-08,Agent
+A0852,Delhi NCR,Gurugram Sector 56,2,838,7990000,27500.0,16,Furnished,24,18,No,0.21,4315,2025-08-23,Agent
+A0810,,Uppal,4,2172,16900000,49500.0,2,Semi-furnished,4,26,Yes,2.49,4269,2025-07-24,Owner
+A0593,Ahmedabad,Chandkheda,3,1549,8790000,30500.0,4,Unfurnished,11,25,Yes,2.68,6460,2025-07-31,Owner
+A1128,Ahmedabad,Chandkheda,3,1552,11500000,33000.0,3,Furnished,10,24,Yes,1.63,2787,2025-08-22,Agent
+A0502,Delhi NCR,Dwarka,2,1084,23669535,37000.0,21,Semi-furnished,0,33,No,6.75,8140,2025-07-20,Owner
+A0539,Kolkata,Behala,2,937,5970000,20000.0,19,Furnished,11,32,Yes,0.5,8929,2025-07-09,Agent
+A1027,Pune,Wakad,3,1502,10570000,30500.0,20,Semi-furnished,13,29,Yes,6.3,8085,2025-07-22,Builder
+A0729,Mumbai,Powai,2,0,17450000,39000.0,19,Unfurnished,15,21,Yes,2.32,7380,2025-07-07,Agent
+A0582,Kolkata,Rajarhat,4,2119,14650000,44000.0,5,Semi-furnished,4,18,Yes,0.41,3377,2025-07-08,Agent
+A0344,Ahmedabad,Maninagar,3,1263,6830000,20000.0,8,Semi-furnished,8,22,Yes,0.52,5016,2025-08-08,Agent
+A1043,Kolkata,Behala,2,1007,5240000,16000.0,6,Unfurnished,5,35,Yes,0.49,2389,2025-09-07,Agent
+A1036,Mumbai,Thane West,3,1247,22900000,56500.0,23,Semi-furnished,4,22,Yes,2.66,2348,2025-07-26,Agent
+A0294,Bengaluru,Hebbal,4,2190,17400000,53500.0,9,Furnished,19,8,Yes,1.79,8053,2025-07-19,Owner
+A0365,Chennai,Anna Nagar,3,1504,11090000,30000.0,10,Unfurnished,11,18,Yes,1.05,9353,2025-08-10,Owner
+A0975,Chennai,Porur,1,696,6070000,20000.0,1,Semi-furnished,20,20,No,2.92,5814,2025-08-20,Builder
+A0660,Delhi NCR,Gurugram Sector 56,2,947,8630000,23000.0,19,Semi-furnished,22,13,Yes,2.39,9255,2025-09-22,Builder
+A0015,Ahmedabad,Maninagar,1,554,3350000,10500.0,18,Unfurnished,24,17,Yes,2.03,1955,2025-09-04,Owner
+A0687,Delhi NCR,Rohini,3,1362,16540000,43500.0,22,Semi-furnished,30,12,No,1.54,5663,2025-09-05,Owner
+A0087,Delhi NCR,Dwarka,2,1132,12750000,33500.0,22,Semi-furnished,18,30,No,3.82,4665,2025-08-06,Builder
+A0371,Mumbai,Andheri West,3,1274,31190000,75500.0,5,Unfurnished,12,8,No,2.4,9400,2025-08-03,Agent
+A0166,Ahmedabad,Bopal,4,2266,16160000,61000.0,23,Semi-furnished,26,32,Yes,3.8,6569,2025-08-14,Owner
+A0132,Chennai,Anna Nagar,2,1033,10500000,28000.0,11,Semi-furnished,17,5,Yes,1.09,4087,2025-07-19,Owner
+A0336,Bengaluru,HSR Layout,3,1479,14850000,42500.0,12,Semi-furnished,29,19,No,1.51,2757,2025-07-06,Builder
+A0060,Bengaluru,Hebbal,2,1018,9140000,24500.0,4,Furnished,26,10,Yes,1.91,6498,2025-08-12,Agent
+A0710,Kolkata,Rajarhat,1,628,4550000,13500.0,18,Semi-furnished,0,22,Yes,0.65,7976,2025-08-26,Owner
+A1014,Bengaluru,Hebbal,3,1324,9590000,28000.0,12,Semi-furnished,3,16,No,1.76,5388,2025-08-12,Owner
+A0677,Mumbai,Malad West,2,1024,15940000,39500.0,17,Unfurnished,24,26,Yes,1.74,8926,2025-07-27,Agent
+A0355,Kolkata,Salt Lake,2,1077,7120000,21000.0,23,Semi-furnished,18,26,Yes,3.07,3594,2025-07-31,Agent
+A0781,Bengaluru,Electronic City,2,875,6110000,18000.0,23,Unfurnished,28,17,Yes,7.14,3694,2025-09-13,Builder
+A0425,Mumbai,Andheri West,2,913,18200000,44000.0,14,Semi-furnished,12,27,Yes,12.76,6952,2025-09-02,Agent
+A0293,Hyderabad,Uppal,2,651,4400000,14000.0,3,Semi-furnished,8,4,Yes,0.39,6337,2025-08-10,Builder
+A0042,Mumbai,Andheri West,3,1407,39880000,120000.0,9,Semi-furnished,10,13,Yes,0.75,3591,2025-07-24,Owner
+A1131,Kolkata,Rajarhat,2,891,5280000,13500.0,9,Unfurnished,15,16,No,2.81,7745,2025-09-27,Owner
+A0330,Pune,Kharadi,2,1016,8740000,30000.0,7,Semi-furnished,18,27,No,0.86,5738,2025-09-13,Owner
+A0615,Pune,Kharadi,3,1474,12290000,43500.0,10,Furnished,25,6,Yes,1.72,7832,2025-08-07,Owner
+A0430,Mumbai,Malad West,3,1359,20960000,51000.0,14,Semi-furnished,29,6,Yes,4.27,2853,2025-09-08,Owner
+A0080,Mumbai,Andheri West,3,1399,29900000,74000.0,22,Semi-furnished,3,29,No,4.21,7417,2025-07-14,Owner
+A0694,Bengaluru,HSR Layout,1,596,6690000,21000.0,14,Semi-furnished,2,33,No,12.05,6377,2025-08-07,Builder
+A0029,Chennai,Anna Nagar,2,1017,8940000,26000.0,22,Semi-furnished,8,35,No,2.45,4846,2025-07-17,Owner
+A0938,Hyderabad,Kondapur,2,809,6850000,21000.0,12,Furnished,18,22,No,1.04,8655,2025-08-17,Owner
+A0708,Delhi NCR,Rohini,2,1005,10900000,31000.0,24,Semi-furnished,21,11,Yes,0.28,3291,2025-09-10,Owner
+A0893,Mumbai,Thane West,2,841,22200000,60000.0,1,Semi-furnished,26,9,No,6.21,4777,2025-08-22,Agent
+A0919,Mumbai,Andheri West,2,1040,22330000,49000.0,1,Unfurnished,0,11,No,2.99,5326,2025-08-31,Agent
+A0835,Hyderabad,Kukatpally,1,712,5630000,18500.0,5,Semi-furnished,23,5,Yes,0.9,7154,2025-07-20,Agent
+A1024,Kolkata,Salt Lake,3,1391,10590000,36000.0,7,Unfurnished,20,8,No,4.26,7716,2025-09-03,Builder
+A0891,Chennai,Porur,2,952,6590000,19500.0,1,Unfurnished,24,35,Yes,1.69,5895,2025-07-14,Owner
+A0255,Bengaluru,Whitefield,3,1491,13610000,35000.0,10,Unfurnished,29,22,Yes,2.18,6159,2025-08-05,Builder
+A0161,Pune,Wakad,1,857,6970000,21000.0,21,Semi-furnished,11,18,Yes,1.33,2742,2025-09-19,Owner
+A0459,Ahmedabad,Chandkheda,3,1441,8680000,28500.0,18,Furnished,15,18,Yes,0.87,3228,2025-08-09,Agent
+A1241,Bengaluru,Whitefield,2,907,10770000,28500.0,14,Unfurnished,30,7,Yes,0.23,3042,2025-09-03,Agent
+A0384,Pune,Wakad,4,2148,18270000,61000.0,12,Semi-furnished,13,25,Yes,1.46,2662,2025-07-25,Owner
+A0314,Ahmedabad,Chandkheda,3,1380,6300000,21500.0,18,Semi-furnished,26,7,No,1.37,6678,2025-09-13,Owner
+A0085,Chennai,Porur,2,1094,8390000,30500.0,23,Semi-furnished,24,24,Yes,1.05,5408,2025-09-25,Builder
+A0575,Bengaluru,Whitefield,3,1384,14830000,45000.0,14,Unfurnished,26,33,No,3.29,5709,2025-07-16,Agent
+A0763,Bengaluru,Whitefield,1,623,7200000,19500.0,14,Semi-furnished,4,7,No,1.14,9148,2025-07-19,Agent
+A0137,Kolkata,New Town,2,992,7490000,21000.0,24,Furnished,7,12,Yes,2.99,3649,2025-09-17,Agent
+A0112,Delhi NCR,Dwarka,3,1383,24420000,58000.0,24,Semi-furnished,18,30,Yes,3.55,6897,2025-08-31,Agent
+A0195,Ahmedabad,Maninagar,3,1459,7790000,,23,Semi-furnished,28,23,No,2.04,7647,2025-09-08,Agent
+A0853,Bengaluru,HSR Layout,1,528,6160000,17000.0,24,Furnished,5,5,Yes,6.03,4070,2025-08-03,Owner
+A0179,Kolkata,Rajarhat,2,836,4190000,14000.0,6,Unfurnished,19,18,Yes,1.73,2650,2025-08-04,Owner
+A0556,Ahmedabad,SG Highway,1,760,7270000,24000.0,16,Semi-furnished,13,4,Yes,1.25,6528,2025-09-26,Agent
+A0724,Hyderabad,Kondapur,2,760,6250000,16500.0,22,Furnished,28,22,No,3.68,9321,2025-09-20,Agent
+A0860,Pune,Hinjewadi,2,956,9210000,25000.0,22,Furnished,3,12,Yes,1.73,8439,2025-08-15,Agent
+A0970,Pune,Hinjewadi,2,935,10910000,32000.0,5,Semi-furnished,26,23,No,0.25,2120,2025-09-26,Agent
+A0497,Hyderabad,Kondapur,2,972,7140000,20500.0,17,Furnished,9,14,Yes,3.78,2520,2025-08-09,Owner
+A0951,Bengaluru,Whitefield,1,572,7220000,19500.0,16,Unfurnished,28,32,Yes,1.64,3079,2025-09-06,Owner
+A0983,Delhi NCR,Noida Sector 62,1,451,5260000,15000.0,6,Semi-furnished,24,19,Yes,1.37,5077,2025-09-27,Owner
+A0806,Delhi NCR,Dwarka,2,655,8150000,20000.0,24,Semi-furnished,7,17,Yes,0.84,9040,2025-07-26,Agent
+A0130,Bengaluru,Hebbal,3,1200,9850000,30000.0,0,Semi-furnished,24,10,Yes,1.55,6035,2025-08-12,Owner
+A0716,Bengaluru,Hebbal,2,816,6570000,19000.0,10,Furnished,19,34,No,5.27,4506,2025-09-07,Agent
+A0338,Delhi NCR,Rohini,3,1609,22080000,66500.0,15,Semi-furnished,18,15,No,2.96,5155,2025-07-16,Builder
+D0017,Ahmedabad,Maninagar,2,844,4550000,14500.0,16,Semi-furnished,1,14,Yes,1.43,3510,2025-07-27,Owner
+A0609,Hyderabad,Uppal,3,1358,8080000,25000.0,16,Semi-furnished,16,30,No,1.06,2266,2025-09-11,Agent
+A0125,Bengaluru,HSR Layout,2,1162,11660000,33500.0,15,Furnished,10,26,No,2.36,5367,2025-08-27,Builder
+A0196,Mumbai,Andheri West,1,690,16500000,32000.0,18,Furnished,21,20,Yes,9.2,4419,2025-08-25,Agent
+A0227,Ahmedabad,Bopal,2,1108,6930000,24500.0,20,Semi-furnished,9,4,Yes,1.99,6503,2025-09-07,Agent
+A0690,Mumbai,Malad West,3,1361,20160000,48500.0,23,Semi-furnished,23,29,Yes,1.46,5380,2025-08-08,Agent
+A0269,Kolkata,Behala,2,993,5080000,14500.0,24,Semi-furnished,15,35,No,4.15,3198,2025-08-22,Agent
+A0153,Kolkata,Salt Lake,2,1057,8350000,29500.0,7,Unfurnished,1,5,Yes,1.45,3682,2025-09-01,Agent
+A0910,Delhi NCR,Gurugram Sector 56,3,1424,12010000,29500.0,22,Unfurnished,23,17,Yes,1.8,6325,2025-07-29,Agent
+A0585,Chennai,Porur,2,880,5710000,17000.0,19,Furnished,25,14,Yes,2.02,5412,2025-09-18,Owner
+A1166,Hyderabad,Gachibowli,4,2062,20440000,57500.0,16,Furnished,3,18,Yes,5.9,3195,2025-07-11,Agent
+A0104,Pune,Baner,2,1144,11540000,36500.0,17,Semi-furnished,18,6,Yes,2.66,7945,2025-08-23,Agent
+A0987,Kolkata,Rajarhat,3,1373,8330000,23500.0,15,Furnished,12,34,Yes,3.6,7298,2025-09-09,Agent
+A0594,Bengaluru,Hebbal,3,1618,14960000,38500.0,12,Semi-furnished,13,15,No,1.45,5560,2025-09-06,Owner
+A1171,Chennai,Velachery,1,380,2230000,6500.0,15,Unfurnished,6,18,Yes,6.53,7654,2025-07-10,Agent
+A1184,Kolkata,Behala,2,869,5070000,16000.0,13,Semi-furnished,12,13,No,2.64,3498,2025-09-13,Builder
+A0787,Mumbai,Malad West,2,785,13850000,33000.0,9,Furnished,16,34,Yes,4.85,3784,2025-08-07,Owner
+A0971,Ahmedabad,Maninagar,2,1079,6210000,20000.0,8,Semi-furnished,22,30,No,0.73,9177,2025-08-04,Agent
+A0720,Pune,Kharadi,2,957,7220000,25000.0,3,Unfurnished,17,27,Yes,2.92,4466,2025-09-21,Owner
+A0885,Pune,Baner,2,959,9750000,29500.0,21,Unfurnished,7,12,Yes,0.38,7170,2025-09-11,Agent
+A0777,Pune,Kharadi,2,1303,9360000,28500.0,3,Semi-furnished,5,21,Yes,0.97,5355,2025-09-16,Agent
+A1028,Chennai,OMR,2,1130,13270000,37500.0,11,Semi-furnished,30,30,Yes,0.45,5550,2025-07-26,Agent
+A0850,Hyderabad,Kukatpally,1,533,4860000,16000.0,1,Semi-furnished,10,4,Yes,9.55,8050,2025-07-16,Agent
+A0895,Chennai,Porur,2,880,6770000,17500.0,23,Semi-furnished,10,10,Yes,2.07,3234,2025-09-06,Agent
+A0228,Mumbai,Andheri West,2,1060,22410000,56000.0,12,Furnished,23,5,Yes,1.86,1880,2025-07-18,Agent
+A1194,Pune,Kharadi,3,1288,8370000,23000.0,21,Furnished,21,10,No,2.9,8770,2025-07-05,Agent
+A0302,Pune,Hinjewadi,2,773,8880000,25500.0,4,Semi-furnished,19,19,Yes,1.45,7425,2025-07-14,Agent
+A0855,Ahmedabad,Chandkheda,2,739,4880000,17500.0,12,Semi-furnished,29,5,Yes,2.82,9036,2025-08-11,Agent
+A1000,Pune,Wakad,3,1610,10160000,29500.0,25,Unfurnished,20,4,Yes,1.53,5421,2025-09-13,Owner
+A0276,Pune,Kharadi,3,1372,13370000,41500.0,3,Semi-furnished,25,12,Yes,2.09,8450,2025-09-29,Owner
+A0127,Pune,Hinjewadi,3,1302,28859840,42000.0,1,Unfurnished,19,31,Yes,4.86,3039,2025-08-29,Owner
+A0406,Ahmedabad,SG Highway,2,989,7760000,24500.0,2,Furnished,3,9,Yes,2.79,5022,2025-07-17,Owner
+A0776,Kolkata,Salt Lake,3,1337,12930000,40500.0,0,Furnished,7,25,Yes,7.16,9256,2025-07-10,Agent
+A0822,Mumbai,Powai,3,1330,30240000,73500.0,20,Unfurnished,0,13,No,2.07,4022,2025-07-19,Agent
+A0712,Kolkata,Salt Lake,3,1230,9880000,31000.0,19,Semi-furnished,25,31,Yes,0.34,7900,2025-09-18,Agent
+A0766,Delhi NCR,Gurugram Sector 56,3,1533,14770000,42000.0,4,Semi-furnished,5,23,No,0.08,6385,2025-07-02,Agent
+A0684,,Bopal,3,1205,9460000,32000.0,14,Furnished,11,10,No,3.3,5817,2025-08-11,Builder
+A0750,Kolkata,Rajarhat,1,722,4080000,12500.0,9,Semi-furnished,20,9,Yes,3.24,3671,2025-07-05,Agent
+A1197,Ahmedabad,Bopal,2,866,5230000,16000.0,15,Unfurnished,10,24,No,2.23,7984,2025-07-26,Agent
+A0304,Pune,Wakad,2,1128,9380000,25500.0,22,Furnished,28,16,Yes,1.54,3741,2025-08-25,Owner
+A0268,Pune,Kharadi,3,1489,11060000,33000.0,20,Semi-furnished,28,4,Yes,2.05,2911,2025-08-12,Agent
+A0546,Pune,Baner,1,631,6130000,18500.0,10,Semi-furnished,30,32,No,2.3,3898,2025-08-26,Owner
+A0213,Mumbai,Malad West,3,1559,35010000,93000.0,20,Furnished,18,35,Yes,0.47,4121,2025-08-01,Owner
+A0897,Kolkata,Behala,3,1173,8030000,23500.0,1,Furnished,16,29,Yes,1.45,8989,2025-07-31,Agent
+A0917,Kolkata,Behala,4,1837,12670000,42000.0,16,Semi-furnished,20,11,Yes,1.75,5639,2025-09-24,Agent
+A0676,Chennai,Velachery,1,700,4770000,13500.0,9,Unfurnished,9,28,No,3.87,8586,2025-09-23,Owner
+A0815,Kolkata,Rajarhat,2,839,6170000,21000.0,2,Unfurnished,11,21,Yes,1.73,2586,2025-08-28,Agent
+A0343,Bengaluru,Electronic City,2,847,6780000,20500.0,23,Semi-furnished,3,9,No,1.29,3635,2025-09-29,Owner
+A0550,Hyderabad,Uppal,2,1085,8660000,27000.0,9,Semi-furnished,4,16,Yes,6.87,8567,2025-08-16,Owner
+A0967,Ahmedabad,Maninagar,1,437,2470000,6500.0,25,Furnished,10,24,Yes,3.91,4939,2025-09-28,Agent
+A0296,Bengaluru,Hebbal,3,1339,15920000,45500.0,10,Semi-furnished,19,6,No,0.94,7162,2025-08-13,Agent
+A0696,Chennai,Anna Nagar,2,1059,9350000,29500.0,13,Unfurnished,20,24,Yes,0.61,8417,2025-07-05,Agent
+A0074,Chennai,Porur,2,1117,7830000,23000.0,11,Unfurnished,26,34,Yes,2.01,2706,2025-07-09,Owner
+A0606,Bengaluru,Whitefield,2,1072,11080000,29500.0,7,Semi-furnished,4,25,Yes,3.35,3801,2025-08-30,Agent
+A0105,Mumbai,Andheri West,2,826,22480000,66500.0,2,Furnished,14,11,No,5.85,8897,2025-07-01,Agent
+A0646,Kolkata,Salt Lake,4,2229,19700000,59500.0,0,Semi-furnished,16,34,Yes,2.43,3987,2025-08-16,Owner
+A1245,Chennai,Anna Nagar,3,1653,14650000,38000.0,19,Semi-furnished,14,30,Yes,3.87,3085,2025-08-06,Owner
+A1041,Bengaluru,Whitefield,2,1185,13180000,33500.0,13,Semi-furnished,3,31,Yes,1.37,3367,2025-08-29,Agent
+A0440,Pune,Wakad,3,1491,9970000,31000.0,3,Unfurnished,23,28,Yes,0.58,4533,2025-08-11,Owner
+A1020,Hyderabad,Gachibowli,3,1465,18540000,50000.0,3,Furnished,7,17,No,2.46,8906,2025-08-03,Agent
+A0092,Chennai,Porur,2,718,4940000,13000.0,8,Semi-furnished,0,34,Yes,2.02,2291,2025-07-12,Agent
+A1107,Pune,Hinjewadi,3,1304,14290000,37500.0,17,Furnished,0,35,Yes,1.39,8847,2025-09-26,Builder
+A0909,Chennai,Porur,1,728,5890000,18000.0,6,Unfurnished,15,19,No,1.51,6186,2025-09-14,Builder
+A0103,Chennai,Anna Nagar,3,1300,11000000,41500.0,19,Unfurnished,4,25,Yes,3.59,4312,2025-07-24,Agent
+A0239,Pune,Wakad,1,523,3880000,10000.0,19,Unfurnished,7,28,Yes,1.97,3130,2025-07-08,Owner
+A0943,Pune,Kharadi,4,1925,16720000,54000.0,16,Semi-furnished,17,18,Yes,0.68,4955,2025-09-20,Agent
+A0939,Ahmedabad,Maninagar,3,1401,12390000,37500.0,10,Semi-furnished,7,12,No,1.29,4766,2025-09-30,Owner
+A0006,Kolkata,Behala,2,904,4340000,12500.0,3,Unfurnished,0,13,No,1.78,2514,2025-08-30,Owner
+A1149,Pune,Wakad,3,1432,11600000,32000.0,1,Unfurnished,4,17,Yes,5.73,8340,2025-09-13,Agent
+A0966,Kolkata,New Town,3,1339,10480000,31000.0,11,Unfurnished,12,5,Yes,1.12,4706,2025-09-29,Owner
+A0019,Ahmedabad,Chandkheda,3,1334,8390000,28000.0,2,Furnished,22,25,Yes,0.96,3453,2025-08-28,Agent
+A0122,Bengaluru,Whitefield,3,1633,21850000,60500.0,16,Semi-furnished,8,6,Yes,3.01,6829,2025-07-06,Owner
+A0662,Pune,Baner,2,1050,15280000,43000.0,2,Furnished,24,29,Yes,0.81,5937,2025-09-09,Agent
+A1130,Delhi NCR,Rohini,2,752,10750000,31500.0,5,Unfurnished,27,23,Yes,3.12,5253,2025-07-18,Agent
+A0275,Bengaluru,Hebbal,2,723,4820000,14000.0,25,Unfurnished,17,17,No,0.38,6399,2025-09-04,Owner
+A0434,Ahmedabad,Bopal,4,1944,13120000,38000.0,4,Unfurnished,9,20,Yes,0.99,2629,2025-07-29,Owner
+A0812,Bengaluru,Whitefield,2,1213,11970000,35000.0,0,Unfurnished,27,17,Yes,2.39,5924,2025-09-08,Agent
+A1185,Kolkata,Rajarhat,3,1346,8770000,27500.0,20,Semi-furnished,2,24,Yes,4.0,3138,2025-08-20,Agent
+A1198,Pune,Hinjewadi,4,2001,19040000,50000.0,7,Unfurnished,20,20,No,1.12,5187,2025-08-02,Agent
+A0182,Pune,Kharadi,2,1253,11370000,31000.0,2,Furnished,12,14,No,2.67,5170,2025-08-04,Builder
+A0185,Kolkata,Behala,3,1380,9120000,31000.0,9,Furnished,4,20,No,1.82,8938,2025-08-10,Owner
+A0407,Pune,Hinjewadi,2,983,10580000,31000.0,4,Unfurnished,25,5,No,6.26,4715,2025-08-26,Agent
+A0866,Ahmedabad,Chandkheda,1,731,4620000,14000.0,1,Semi-furnished,28,27,No,0.08,8335,2025-08-30,Agent
+A0521,Ahmedabad,Chandkheda,2,1197,6210000,20000.0,20,Unfurnished,2,17,Yes,3.48,6952,2025-07-29,Owner
+A1004,Chennai,Velachery,1,577,3750000,10000.0,16,Semi-furnished,22,20,No,2.07,6784,2025-07-17,Agent
+A0381,Bengaluru,HSR Layout,3,1239,11800000,35000.0,10,Semi-furnished,28,25,No,0.58,3304,2025-08-30,Agent
+A0428,Bengaluru,HSR Layout,3,1505,14900000,43000.0,21,Furnished,26,8,No,2.37,8354,2025-09-20,Owner
+A0079,Delhi NCR,Dwarka,2,1113,15000000,36500.0,1,Unfurnished,3,29,No,3.28,3170,2025-08-09,Builder
+A1010,Delhi NCR,Gurugram Sector 56,3,1252,8290000,20000.0,7,Unfurnished,18,11,Yes,0.98,1950,2025-07-24,Agent
+D0002,Ahmedabad,SG Highway,2,953,6980000,26000.0,4,Semi-furnished,15,9,Yes,0.48,8710,2025-09-29,Owner
+A0608,Ahmedabad,Bopal,3,1370,10500000,39500.0,15,Semi-furnished,5,25,No,2.1,9019,2025-09-16,Builder
+A1125,Pune,Wakad,4,2097,16180000,46000.0,21,Unfurnished,17,25,Yes,4.8,2960,2025-09-07,Builder
+A1217,Pune,Baner,3,1392,16860000,51500.0,3,Furnished,25,18,Yes,3.18,7322,2025-07-07,Agent
+A1058,Chennai,Anna Nagar,3,1536,15350000,41500.0,9,Semi-furnished,27,5,Yes,3.2,2003,2025-07-24,Agent
+A1113,Ahmedabad,Chandkheda,3,1390,8160000,27500.0,1,Semi-furnished,15,34,No,2.91,4918,2025-08-12,Builder
+A0959,Bengaluru,Electronic City,2,1157,9110000,26500.0,18,Semi-furnished,12,13,No,8.39,2404,2025-07-23,Builder
+A0560,Pune,Wakad,3,1434,11310000,33000.0,17,Furnished,24,30,Yes,2.35,3659,2025-09-02,Agent
+A0847,Mumbai,Malad West,1,427,8250000,21500.0,0,Furnished,23,9,Yes,1.3,7824,2025-07-19,Agent
+A0691,Mumbai,Malad West,2,781,22075269,27500.0,17,Furnished,10,15,Yes,1.02,3838,2025-08-16,Agent
+A1231,Kolkata,Behala,2,1142,5020000,20500.0,19,Furnished,24,25,Yes,2.23,5362,2025-09-28,Builder
+A1183,Kolkata,Salt Lake,4,2072,21700000,68000.0,12,Semi-furnished,27,27,Yes,1.08,3745,2025-07-12,Owner
+A0437,Mumbai,Thane West,1,670,15620000,39500.0,2,Furnished,10,25,Yes,3.4,2938,2025-09-10,Agent
+A0491,Mumbai,Powai,3,1372,38900000,99500.0,10,Semi-furnished,6,29,No,2.15,4844,2025-07-03,Owner
+D0019,Chennai,Velachery,4,2001,13730000,45500.0,17,Unfurnished,15,12,Yes,0.48,4123,2025-09-25,Builder
+A1164,Chennai,Anna Nagar,2,1109,12260000,35000.0,12,Furnished,26,22,Yes,2.52,8291,2025-07-26,Agent
+A0070,Bengaluru,Electronic City,2,901,6220000,17500.0,11,Unfurnished,28,6,Yes,1.84,5043,2025-07-03,Owner
+A0809,Bengaluru,Whitefield,3,1387,15270000,44000.0,5,Semi-furnished,23,20,Yes,2.23,2482,2025-08-27,Agent
+A0012,Chennai,Velachery,2,909,4870000,15500.0,19,Unfurnished,5,20,No,2.0,7542,2025-07-24,Agent
+A0145,Delhi NCR,Gurugram Sector 56,2,841,6540000,15500.0,1,Unfurnished,3,7,Yes,4.21,9324,2025-09-17,Owner
+A0918,Delhi NCR,Noida Sector 62,2,946,9790000,23000.0,6,Semi-furnished,22,10,Yes,5.45,9426,2025-07-17,Agent
+A0640,Hyderabad,Kondapur,2,966,8920000,29000.0,13,Semi-furnished,6,14,No,1.12,1939,2025-08-03,Agent
+A0177,Ahmedabad,Chandkheda,2,1222,4890000,17000.0,23,Semi-furnished,16,9,Yes,1.62,2183,2025-09-30,Owner
+A0995,Ahmedabad,Bopal,2,734,4440000,16000.0,17,Unfurnished,26,4,Yes,2.24,5031,2025-08-18,Owner
+A0441,Delhi NCR,Rohini,2,877,12400000,28000.0,7,Semi-furnished,4,25,Yes,3.78,3563,2025-08-31,Agent
+A0522,Hyderabad,Gachibowli,1,576,5620000,15500.0,7,Semi-furnished,21,31,Yes,2.81,8658,2025-08-21,Builder
+D0007,Kolkata,Behala,3,1320,7350000,23500.0,4,Unfurnished,0,11,Yes,0.68,8773,2025-09-27,Owner
+A1005,Kolkata,New Town,3,1595,12800000,34500.0,9,Semi-furnished,11,11,Yes,1.04,7331,2025-08-12,Agent
+A0144,Hyderabad,Uppal,2,1018,5750000,18500.0,7,Semi-furnished,9,15,No,2.27,2937,2025-08-01,Agent
+A0754,Hyderabad,Kukatpally,2,1013,9820000,28000.0,7,Unfurnished,17,10,Yes,2.94,2068,2025-07-09,Agent
+A0520,Pune,Baner,3,1557,18290000,56000.0,17,Semi-furnished,22,20,Yes,0.63,5619,2025-08-04,Agent
+A0823,Mumbai,Andheri West,2,797,15140000,37500.0,9,Unfurnished,21,21,No,3.89,7873,2025-08-05,Owner
+A0429,Mumbai,Malad West,1,841,15270000,46000.0,2,Semi-furnished,30,26,Yes,0.88,4234,2025-08-31,Agent
+A0613,Hyderabad,Uppal,1,404,3000000,9500.0,1,Furnished,24,6,Yes,1.35,4837,2025-09-22,Owner
+A1033,Ahmedabad,Chandkheda,3,1327,8050000,28000.0,13,Furnished,4,34,Yes,4.57,6060,2025-07-19,Agent
+A0157,Hyderabad,Uppal,3,1374,10780000,27500.0,20,Semi-furnished,13,28,No,1.52,5702,2025-08-03,Agent
+A0540,Hyderabad,Uppal,3,1300,7480000,23000.0,14,Semi-furnished,10,28,Yes,2.83,4404,2025-07-16,Agent
+A0462,Chennai,Porur,2,1059,8500000,24500.0,25,Semi-furnished,17,25,No,1.54,1960,2025-07-02,Owner
+A0577,Mumbai,Powai,4,2197,54790000,,25,Semi-furnished,25,11,No,2.9,2890,2025-08-19,Agent
+A0256,Chennai,OMR,2,1109,10240000,30500.0,18,Furnished,17,11,Yes,1.25,7404,2025-09-27,Agent
+A0980,Bengaluru,HSR Layout,2,1084,8230000,24500.0,22,Semi-furnished,3,32,Yes,0.53,5883,2025-08-20,Owner
+A1007,Chennai,Porur,3,1275,10390000,28500.0,20,Semi-furnished,30,14,Yes,2.5,8243,2025-09-30,Owner
+A0561,Kolkata,Behala,2,1299,6310000,20500.0,22,Unfurnished,3,32,Yes,3.03,5737,2025-09-29,Builder
+A0209,Hyderabad,Kukatpally,1,380,3690000,11500.0,9,Semi-furnished,30,27,Yes,3.7,3475,2025-07-23,Agent
+A0911,Ahmedabad,Maninagar,4,2045,11830000,41500.0,23,Semi-furnished,7,17,No,4.73,3605,2025-07-01,Agent
+A0002,Pune,Kharadi,2,1070,6730000,17000.0,11,Semi-furnished,26,9,Yes,0.58,2683,2025-07-05,Owner
+A0270,Pune,Wakad,1,688,5500000,15500.0,18,Semi-furnished,27,7,No,2.14,3742,2025-07-25,Owner
+A0266,Chennai,Porur,1,436,3990000,13000.0,24,Furnished,19,24,Yes,0.76,6604,2025-09-22,Builder
+A0915,Kolkata,Behala,1,576,3460000,11000.0,0,Semi-furnished,19,12,No,2.65,7052,2025-08-27,Agent
+A0231,Bengaluru,HSR Layout,3,1464,13860000,46500.0,18,Furnished,4,7,Yes,1.6,3368,2025-07-13,Agent
+D0005,Kolkata,Behala,2,997,5160000,15500.0,4,Unfurnished,26,32,Yes,1.73,3484,2025-07-15,Agent
+A1120,Chennai,Anna Nagar,1,496,5370000,15000.0,16,Furnished,0,25,No,1.63,8291,2025-07-24,Owner
+A1250,Bengaluru,Electronic City,1,813,6140000,19000.0,8,Unfurnished,23,33,Yes,1.51,4733,2025-09-20,Agent
+A0865,Hyderabad,Kondapur,2,1090,10040000,28000.0,22,Semi-furnished,16,16,No,4.95,7291,2025-09-29,Agent
+A1067,,Powai,3,1433,40290000,110500.0,9,Semi-furnished,15,25,No,6.85,7503,2025-07-11,Agent
+A0874,Mumbai,Thane West,1,642,11230000,30500.0,16,Semi-furnished,13,5,No,2.78,5678,2025-07-14,Agent
+A1135,Bengaluru,Electronic City,1,592,4230000,11500.0,25,Semi-furnished,12,8,Yes,2.43,2917,2025-07-18,Agent
+A0399,Ahmedabad,Bopal,2,935,7870000,25000.0,21,Furnished,17,9,Yes,2.12,7614,2025-08-04,Owner
+A1158,Hyderabad,Kondapur,2,999,8970000,30500.0,24,Furnished,19,14,No,0.8,6334,2025-09-08,Owner
+A0046,Hyderabad,Kondapur,2,895,8320000,22000.0,21,Furnished,11,28,Yes,1.69,2599,2025-09-26,Builder
+A0162,Ahmedabad,Maninagar,2,867,4910000,,13,Furnished,27,21,Yes,1.55,3771,2025-07-22,Owner
+A0992,Chennai,Velachery,4,2187,16750000,45000.0,24,Semi-furnished,25,12,Yes,0.75,9281,2025-07-22,Builder
+A0728,Chennai,Anna Nagar,3,1332,10790000,30000.0,23,Unfurnished,22,22,No,2.57,6439,2025-08-01,Agent
+A0630,Delhi NCR,Dwarka,3,1515,20450000,62500.0,21,Semi-furnished,20,23,Yes,3.12,3312,2025-07-10,Agent
+A0289,Mumbai,Malad West,2,1166,16300000,40000.0,22,Furnished,24,29,Yes,3.5,3781,2025-08-04,Agent
+A1060,Pune,Wakad,3,1453,13940000,45000.0,9,Semi-furnished,14,10,Yes,3.91,5776,2025-09-10,Agent
+A1239,Ahmedabad,Bopal,2,949,6280000,17500.0,2,Unfurnished,21,34,Yes,2.98,4116,2025-07-15,Owner
+A0576,Bengaluru,Electronic City,1,733,5650000,18000.0,23,Semi-furnished,12,18,Yes,5.14,8484,2025-07-03,Agent
+A0851,Delhi NCR,Rohini,4,2031,29610000,78000.0,4,Furnished,17,22,Yes,1.64,8934,2025-07-13,Agent
+A0912,Ahmedabad,SG Highway,2,1010,6250000,20500.0,22,Semi-furnished,29,12,Yes,1.71,4377,2025-07-24,Owner
+A1151,Bengaluru,HSR Layout,3,1317,15830000,43500.0,2,Unfurnished,16,29,No,1.75,2231,2025-07-30,Owner
+A0933,Kolkata,Rajarhat,3,1380,9240000,29500.0,11,Unfurnished,11,13,No,1.95,8243,2025-08-16,Owner
+A1101,Delhi NCR,Dwarka,2,1099,15380000,40500.0,21,Semi-furnished,16,32,Yes,2.14,6242,2025-07-04,Agent
+A0248,Pune,Kharadi,4,2119,19020000,59500.0,7,Furnished,16,20,Yes,2.21,6789,2025-08-22,Agent
+A0477,Bengaluru,Electronic City,2,906,7550000,19500.0,22,Furnished,29,4,Yes,1.28,3687,2025-07-25,Owner
+A0086,Pune,Kharadi,3,1330,8760000,22500.0,8,Furnished,12,6,Yes,3.86,4146,2025-07-05,Agent
+A0470,Hyderabad,Kukatpally,3,1410,9570000,35000.0,22,Unfurnished,27,15,Yes,0.6,8549,2025-08-07,Owner
+A0226,Kolkata,New Town,4,2112,14860000,40000.0,24,Unfurnished,26,5,Yes,6.42,5625,2025-08-06,Owner
+A0775,Pune,Kharadi,2,979,7550000,24000.0,15,Unfurnished,18,32,Yes,5.55,5770,2025-07-27,Agent
+A0332,Mumbai,Andheri West,2,1035,23480000,55000.0,5,Semi-furnished,18,6,Yes,5.76,8842,2025-09-16,Agent
+A0234,Pune,Kharadi,1,399,2650000,8500.0,13,Semi-furnished,10,27,No,1.24,3841,2025-07-11,Builder
+A0589,Delhi NCR,Noida Sector 62,2,1089,11750000,29500.0,14,Semi-furnished,1,28,No,4.57,5146,2025-09-17,Agent
+A0476,Pune,Hinjewadi,2,956,6580000,20500.0,17,Semi-furnished,12,10,Yes,5.34,1972,2025-09-22,Owner
+A0600,Chennai,Velachery,3,1491,10860000,28500.0,6,Semi-furnished,20,4,No,1.11,7076,2025-08-12,Agent
+A0422,Delhi NCR,Rohini,2,885,11350000,28000.0,9,Semi-furnished,27,25,No,1.8,1942,2025-08-28,Agent
+A0183,Bengaluru,HSR Layout,4,1913,18520000,47500.0,21,Semi-furnished,22,34,No,1.53,2600,2025-08-13,Agent
+A0989,Mumbai,Malad West,2,925,12570000,34000.0,17,Unfurnished,22,19,No,1.78,8661,2025-09-24,Builder
+A1001,Hyderabad,Kukatpally,3,1510,13920000,39000.0,16,Semi-furnished,23,18,Yes,1.72,9236,2025-07-19,Builder
+A0050,Delhi NCR,Gurugram Sector 56,2,1096,12030000,24500.0,5,Furnished,28,20,Yes,2.76,6203,2025-08-20,Agent
+A1190,Pune,Hinjewadi,2,1175,12000000,37000.0,9,Semi-furnished,11,25,Yes,2.11,2491,2025-08-10,Owner
+A1030,Kolkata,Salt Lake,3,1516,10260000,29000.0,17,Semi-furnished,29,22,Yes,2.01,2013,2025-09-26,Owner
+A0530,,Anna Nagar,2,1057,10570000,28000.0,4,Unfurnished,5,20,Yes,1.38,2155,2025-09-24,Agent
+A0487,Bengaluru,HSR Layout,2,1066,11450000,37000.0,4,Unfurnished,13,23,Yes,5.96,5027,2025-09-18,Builder
+A0498,Ahmedabad,Maninagar,3,1656,11740000,34500.0,7,Unfurnished,23,7,Yes,5.4,1806,2025-09-10,Agent
+A0107,Chennai,Porur,2,1060,10440000,30500.0,16,Semi-furnished,0,29,Yes,0.08,8680,2025-07-01,Agent
+A0444,Mumbai,Powai,3,1421,40640000,121500.0,19,Semi-furnished,4,18,Yes,0.88,4767,2025-07-19,Agent
+A0647,Kolkata,Behala,1,669,3110000,12000.0,23,Unfurnished,6,35,Yes,1.44,2767,2025-08-04,Owner
+A1037,Mumbai,Andheri West,2,1155,35550000,97500.0,7,Furnished,23,34,Yes,2.47,2238,2025-09-10,Owner
+A0727,Kolkata,Behala,3,1612,9990000,32500.0,20,Unfurnished,0,31,Yes,1.39,5821,2025-08-04,Agent
+A0191,Kolkata,New Town,2,1129,5370000,16000.0,21,Unfurnished,14,23,No,3.85,3819,2025-09-19,Agent
+A0283,Mumbai,Malad West,2,1026,17380000,39500.0,16,Semi-furnished,30,32,Yes,2.69,2767,2025-07-04,Builder
+A0030,Delhi NCR,Rohini,1,670,9620000,25500.0,3,Unfurnished,13,19,No,0.26,7900,2025-07-04,Owner
+A0170,Kolkata,New Town,3,1497,14090000,43500.0,3,Semi-furnished,30,12,No,5.83,6601,2025-08-04,Agent
+A1002,Ahmedabad,SG Highway,1,813,6470000,,0,Unfurnished,15,24,Yes,3.17,5455,2025-09-05,Owner
+A0101,Hyderabad,Uppal,2,1098,7810000,26500.0,11,Semi-furnished,16,19,Yes,0.92,5393,2025-09-08,Agent
+A0198,Pune,Wakad,2,964,8470000,23500.0,5,Semi-furnished,21,23,Yes,2.53,2552,2025-08-26,Owner
+A0496,Mumbai,Thane West,3,1380,21290000,49000.0,24,Semi-furnished,12,12,Yes,7.29,2191,2025-09-04,Owner
+A0648,Mumbai,Andheri West,2,976,21760000,51000.0,24,Furnished,8,23,No,1.08,3465,2025-09-29,Agent
+A0988,Ahmedabad,Chandkheda,2,1218,4240000,16000.0,17,Semi-furnished,4,6,No,4.29,4319,2025-07-21,Builder
+A0045,Mumbai,Powai,2,991,23160000,55500.0,24,Furnished,14,20,Yes,2.49,3217,2025-07-14,Agent
+A0711,Hyderabad,Kukatpally,4,2343,17540000,47500.0,19,Furnished,25,33,Yes,0.5,3884,2025-08-18,Agent
+A0374,Chennai,Porur,1,-1,4430000,12000.0,16,Semi-furnished,12,35,Yes,3.86,9342,2025-07-30,Agent
+A0679,Pune,Hinjewadi,2,1317,16270000,49000.0,0,Furnished,6,33,Yes,1.34,4442,2025-08-07,Agent
+A0567,Delhi NCR,Gurugram Sector 56,4,2161,32438642,34500.0,16,Semi-furnished,13,18,Yes,2.5,4922,2025-09-08,Builder
+A0848,Pune,Kharadi,1,481,3070000,13500.0,16,Semi-furnished,23,35,No,5.14,5258,2025-08-15,Builder
+A0461,Pune,Baner,3,1132,11210000,34000.0,8,Unfurnished,18,28,Yes,1.37,2813,2025-07-04,Agent
+A1156,Ahmedabad,Maninagar,2,989,5680000,18000.0,5,Semi-furnished,17,23,Yes,1.45,6350,2025-08-15,Agent
+A0040,Hyderabad,Gachibowli,3,1255,15300000,43000.0,1,Semi-furnished,4,19,No,0.84,7011,2025-08-12,Agent
+A0435,Delhi NCR,Dwarka,1,621,7880000,17500.0,12,Semi-furnished,0,9,Yes,3.55,7785,2025-07-03,Agent
+A0974,Bengaluru,Electronic City,1,582,4330000,13000.0,1,Unfurnished,23,26,No,1.22,5940,2025-09-22,Agent
+A1008,Chennai,Anna Nagar,2,826,8160000,22500.0,3,Semi-furnished,29,26,No,2.67,7954,2025-08-12,Agent
+A0457,Delhi NCR,Rohini,1,651,8080000,22000.0,24,Semi-furnished,7,23,No,0.24,3315,2025-07-04,Agent
+A0261,Bengaluru,HSR Layout,3,1434,17540000,50500.0,12,Furnished,23,15,Yes,0.22,8122,2025-09-06,Agent
+A0036,Ahmedabad,Maninagar,3,1335,10170000,30500.0,11,Semi-furnished,11,25,Yes,0.87,5011,2025-08-07,Agent
+A0828,Delhi NCR,Noida Sector 62,1,592,5610000,15000.0,3,Unfurnished,22,8,Yes,3.22,7731,2025-08-31,Owner
+A0310,Hyderabad,Uppal,1,524,3820000,14500.0,1,Furnished,13,8,Yes,2.49,7560,2025-08-31,Owner
+A0277,Kolkata,Salt Lake,3,1407,11630000,33000.0,14,Semi-furnished,0,20,Yes,7.1,8843,2025-07-03,Agent
+A0637,Delhi NCR,Noida Sector 62,3,1308,12240000,39000.0,22,Furnished,27,27,Yes,1.48,9266,2025-09-19,Agent
+A0655,Delhi NCR,Dwarka,3,1403,23060000,62500.0,3,Semi-furnished,27,26,No,1.82,8326,2025-07-12,Agent
+A0623,Bengaluru,HSR Layout,3,1444,16810000,50000.0,2,Unfurnished,26,4,No,1.91,8001,2025-08-30,Agent
+A0845,Chennai,Anna Nagar,3,1328,10970000,30000.0,18,Furnished,6,4,Yes,4.3,7931,2025-07-23,Agent
+A0394,Delhi NCR,Rohini,3,1501,20220000,62000.0,1,Furnished,15,35,Yes,1.28,6410,2025-09-05,Agent
+A0108,Bengaluru,Hebbal,3,1209,13660000,41000.0,3,Furnished,10,26,No,3.86,5554,2025-08-03,Agent
+A0350,Chennai,Velachery,2,924,6310000,21000.0,4,Unfurnished,16,11,Yes,1.7,5324,2025-07-03,Owner
+A0525,Delhi NCR,Noida Sector 62,4,1909,21070000,50500.0,14,Unfurnished,17,34,Yes,1.82,8053,2025-08-25,Owner
+A0785,Pune,Hinjewadi,2,1072,12000000,34500.0,3,Semi-furnished,6,19,Yes,1.53,3570,2025-07-07,Owner
+A0048,Chennai,Anna Nagar,1,456,4220000,13000.0,13,Unfurnished,16,6,Yes,1.15,6065,2025-07-17,Owner
+A0204,Mumbai,Andheri West,3,1171,26970000,66000.0,19,Semi-furnished,17,18,Yes,4.6,7524,2025-09-23,Agent
+A0022,Mumbai,Thane West,2,844,13210000,32500.0,23,Furnished,26,16,Yes,3.02,5290,2025-07-09,Agent
+A0403,Pune,Hinjewadi,3,1419,15820000,48000.0,16,Unfurnished,16,14,Yes,3.01,4119,2025-09-17,Agent
+A1108,Hyderabad,Kukatpally,2,749,6370000,19500.0,7,Unfurnished,19,11,Yes,0.93,5220,2025-07-06,Owner
+A1155,Pune,Hinjewadi,2,941,9150000,30500.0,15,Unfurnished,11,10,No,6.41,9067,2025-09-24,Agent
+A0990,Mumbai,Thane West,2,1242,25270000,58500.0,22,Semi-furnished,21,11,No,1.18,6906,2025-08-10,Agent
+A0742,Chennai,Anna Nagar,3,1596,14620000,42500.0,18,Semi-furnished,6,10,Yes,1.9,6501,2025-08-26,Agent
+A1148,Pune,Baner,3,1276,11250000,30000.0,16,Semi-furnished,26,32,Yes,1.78,5391,2025-09-26,Agent
+A0034,Kolkata,New Town,3,1273,9130000,29500.0,14,Unfurnished,1,27,Yes,9.44,8979,2025-09-06,Owner
+A0788,Kolkata,Rajarhat,3,1383,7060000,23000.0,22,Semi-furnished,0,6,No,3.14,3708,2025-09-18,Agent
+A0924,Bengaluru,HSR Layout,2,1098,10980000,36000.0,19,Unfurnished,28,12,Yes,2.71,3246,2025-09-02,Agent
+A1044,Delhi NCR,Gurugram Sector 56,3,1498,7312243,36000.0,17,Furnished,1,34,Yes,1.12,4821,2025-07-23,Builder
+A1227,Bengaluru,HSR Layout,3,1215,15670000,47000.0,11,Furnished,22,25,Yes,2.51,4776,2025-09-10,Owner
+A0580,Kolkata,Behala,1,503,2920000,8500.0,7,Unfurnished,14,9,No,0.7,3231,2025-09-08,Owner
+A0482,Kolkata,Salt Lake,1,647,5360000,15000.0,6,Furnished,8,32,Yes,0.51,2470,2025-07-15,Agent
+A0932,Ahmedabad,Chandkheda,1,632,3250000,9500.0,0,Semi-furnished,16,27,Yes,3.24,7238,2025-07-30,Builder
+A0357,Hyderabad,Kondapur,3,1162,9130000,29500.0,8,Semi-furnished,13,5,Yes,2.9,8922,2025-07-17,Owner
+A0760,Chennai,OMR,3,1435,12110000,40500.0,15,Unfurnished,2,4,No,1.49,2480,2025-07-08,Agent
+A0093,Ahmedabad,Bopal,3,1588,10170000,33000.0,15,Furnished,15,13,Yes,2.71,4132,2025-07-26,Agent
+A1176,Mumbai,Malad West,3,1327,24950000,54500.0,6,Furnished,18,14,No,3.55,8557,2025-08-17,Owner
+A0804,Ahmedabad,Bopal,3,1385,7890000,25000.0,21,Semi-furnished,27,20,No,0.04,4843,2025-09-12,Owner
+A0746,Bengaluru,Hebbal,3,1497,14200000,39000.0,21,Semi-furnished,20,16,Yes,3.28,6929,2025-07-08,Agent
+A0280,Bengaluru,Hebbal,2,961,8630000,24000.0,15,Semi-furnished,25,16,Yes,4.98,8228,2025-07-30,Owner
+A0765,Bengaluru,Hebbal,2,1224,9650000,29500.0,15,Furnished,24,6,Yes,4.28,3359,2025-08-04,Agent
+A0605,Kolkata,Behala,2,865,4140000,14000.0,4,Semi-furnished,16,9,Yes,0.69,3854,2025-09-26,Owner
+D0012,Delhi NCR,Gurugram Sector 56,4,2232,49893796,66500.0,0,Furnished,16,16,Yes,1.28,9091,2025-09-14,Owner
+A0401,Mumbai,Andheri West,2,921,26550000,62500.0,8,Semi-furnished,9,17,Yes,3.08,9268,2025-08-26,Owner
+A0258,Pune,Hinjewadi,3,1515,17070000,56000.0,16,Semi-furnished,28,14,Yes,3.74,7288,2025-08-13,Owner
+A0945,Ahmedabad,Chandkheda,1,797,3400000,11000.0,18,Furnished,13,10,Yes,4.37,5431,2025-08-29,Owner
+A1097,Kolkata,New Town,2,1005,8510000,26000.0,23,Unfurnished,12,20,Yes,1.45,7977,2025-07-01,Builder
+A1220,Pune,Kharadi,3,1350,8500000,26500.0,14,Furnished,6,21,No,2.12,4618,2025-09-07,Agent
+A1162,Bengaluru,Hebbal,2,965,8020000,24000.0,14,Furnished,29,24,Yes,4.34,6418,2025-07-07,Agent
+A0495,Delhi NCR,Noida Sector 62,2,888,10800000,24000.0,8,Furnished,15,21,No,1.69,4486,2025-07-04,Agent
+A0773,Hyderabad,Kukatpally,2,961,6940000,22500.0,12,Furnished,30,8,Yes,7.73,6705,2025-07-18,Agent
+A0551,Ahmedabad,Chandkheda,1,493,2980000,,23,Unfurnished,13,13,No,1.15,5669,2025-07-21,Builder
+A0202,Bengaluru,Whitefield,2,1028,10920000,25000.0,21,Semi-furnished,26,34,No,3.84,4287,2025-08-11,Owner
+A0313,Hyderabad,Kukatpally,2,794,6110000,21000.0,16,Furnished,6,35,Yes,1.91,2417,2025-09-25,Owner
+A0291,Mumbai,Andheri West,2,992,21080000,54500.0,13,Semi-furnished,9,28,Yes,12.42,6796,2025-09-07,Owner
+A1214,Kolkata,New Town,2,1186,9140000,29000.0,4,Unfurnished,16,11,Yes,0.96,6415,2025-09-16,Owner
+A0764,Delhi NCR,Noida Sector 62,3,1169,14260000,40500.0,12,Semi-furnished,14,25,Yes,1.94,4631,2025-07-24,Owner
+A1137,Pune,Kharadi,3,1359,9230000,31000.0,6,Semi-furnished,22,16,Yes,3.21,3351,2025-07-09,Owner
+A0950,Hyderabad,Gachibowli,2,1025,8110000,29500.0,18,Unfurnished,5,25,Yes,2.25,6897,2025-09-30,Agent
+A0184,Mumbai,Malad West,2,912,13860000,35000.0,8,Semi-furnished,9,6,Yes,1.96,7338,2025-07-16,Owner
+A1177,Delhi NCR,Gurugram Sector 56,1,757,7410000,24000.0,6,Furnished,25,13,Yes,0.68,9297,2025-07-04,Agent
+A1069,Delhi NCR,Rohini,3,1147,14270000,35000.0,6,Semi-furnished,4,10,Yes,1.29,1802,2025-09-25,Owner
+A1031,Bengaluru,Whitefield,2,1242,13850000,41000.0,2,Semi-furnished,19,30,Yes,2.51,6151,2025-09-10,Agent
+A0251,Bengaluru,Whitefield,2,998,11870000,36000.0,23,Semi-furnished,8,17,Yes,3.39,8319,2025-07-02,Agent
+A0824,Kolkata,Salt Lake,1,737,5150000,16500.0,25,Semi-furnished,24,6,Yes,3.12,2415,2025-09-09,Agent
+A1100,Mumbai,Powai,1,653,16560000,35000.0,2,Semi-furnished,1,30,Yes,1.59,2067,2025-08-20,Owner
+A0941,Ahmedabad,SG Highway,2,794,7140000,23000.0,16,Furnished,10,27,No,0.87,4721,2025-09-09,Agent
+A0392,Pune,Kharadi,2,1050,6560000,19000.0,5,Furnished,27,28,Yes,2.05,3410,2025-08-05,Agent
+A1093,Delhi NCR,Dwarka,2,1229,21360000,59000.0,0,Furnished,16,11,Yes,3.86,2330,2025-09-09,Owner
+A1192,Kolkata,Rajarhat,2,974,6830000,26000.0,14,Semi-furnished,6,6,No,1.69,3497,2025-09-30,Agent
+A0905,Bengaluru,Whitefield,2,908,10590000,30500.0,25,Semi-furnished,20,33,Yes,1.42,4336,2025-07-02,Agent
+A0731,Pune,Baner,2,876,9130000,27000.0,2,Semi-furnished,11,4,No,1.06,4762,2025-09-01,Owner
+A0555,Kolkata,Salt Lake,1,579,4980000,17000.0,7,Semi-furnished,9,27,No,2.1,6932,2025-07-06,Owner
+A0367,Bengaluru,Electronic City,3,1541,12640000,42500.0,2,Semi-furnished,24,23,No,2.14,7788,2025-07-31,Owner
+A0346,Mumbai,Powai,3,12,25660000,,23,Unfurnished,14,8,Yes,2.13,6940,2025-09-15,Owner
+A0536,Bengaluru,Whitefield,3,1390,16460000,47000.0,17,Semi-furnished,2,26,No,3.18,4798,2025-08-21,Agent
+A1210,Mumbai,Powai,3,1483,38190000,99500.0,8,Semi-furnished,2,6,No,4.82,7468,2025-08-25,Agent
+A0920,Mumbai,Powai,2,1131,28520000,68500.0,9,Unfurnished,27,14,Yes,1.76,8218,2025-08-11,Agent
+A0212,Hyderabad,Kondapur,4,1887,18200000,56500.0,0,Unfurnished,23,10,Yes,2.28,6073,2025-08-23,Builder
+A0503,Chennai,Anna Nagar,3,1441,14410000,39000.0,4,Semi-furnished,9,23,Yes,1.81,6188,2025-08-31,Owner
+A0538,Chennai,Velachery,1,778,6600000,19000.0,4,Furnished,20,23,No,2.76,3626,2025-07-28,Agent
+A1221,Mumbai,Malad West,3,1418,43124485,57000.0,24,Furnished,10,24,No,1.41,3517,2025-07-03,Agent
+A0176,Pune,Hinjewadi,3,1455,12880000,36500.0,25,Furnished,3,32,Yes,1.71,4841,2025-07-06,Builder

@@ -1,0 +1,19 @@
+Clean Listings = COUNTROWS ( ApartmentListings )
+
+Median Price per Sq Ft =
+MEDIAN ( ApartmentListings[price_per_sqft] )
+
+Median Net Yield % =
+MEDIAN ( ApartmentListings[net_rental_yield_pct] )
+
+Strong Candidates =
+CALCULATE (
+    [Clean Listings],
+    ApartmentListings[investment_band] = "Strong candidate"
+)
+
+Unusually Low Prices =
+CALCULATE (
+    [Clean Listings],
+    LEFT ( ApartmentListings[price_flag], 13 ) = "Unusually low"
+)
